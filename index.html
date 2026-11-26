@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>xlx</title>
+<meta name="description" content="xlx is an artist-run studio in Brussels for Roel Heremans, Stijn Demeulenaere and Nazanin Fakoor.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,500;12..96,700&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<style>
+/* xlx-studio.be, 24.11.2026. Stijl: B³ Electric Editorial. */
+:root{
+  --ink:#101014; --paper:#f5f4f0; --white:#fff; --amber:#ffba31; --cobalt:#3157db;
+  --mint:#89dcca; --violet:#a58bed; --lime:#e0f258; --coral:#f07362;
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Instrument Sans",system-ui,sans-serif;
+  --pad:4.8vw;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.58 var(--body)}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:2px}
+:is(a,button):focus-visible{outline:3px solid var(--cobalt);outline-offset:4px}
+::selection{background:var(--cobalt);color:#fff}
+img{display:block;width:100%;height:100%;object-fit:cover}
+
+/* 1. cover: amber, alleen xlx klein in het midden; woorden wit, hard aan en uit */
+.cover{height:100svh;display:grid;place-items:center;background:var(--amber);
+  border-bottom:2px solid var(--ink);container-type:inline-size;overflow-x:clip;padding:0 18px}
+.mark{width:100%;margin:0;font:300 min(72px,12cqi)/1 var(--display);letter-spacing:-.02em;user-select:none}
+.mark .row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:baseline;white-space:pre}
+.pre,.suf{display:flex;align-items:baseline;min-width:0;color:var(--white)}
+.pre{justify-content:flex-end}
+.mark.gone .x3{visibility:hidden}
+
+/* 2. missie: papier, links uitgelijnd, smalle uitleg rechts */
+.section{padding:clamp(60px,8vw,132px) var(--pad)}
+.intro{display:block}
+/* missie als overzicht: één gedachte per regel, kernwoorden in vlakke kleurvelden */
+.mission{margin:0;font:400 clamp(28px,3.4vw,56px)/1.12 var(--display);letter-spacing:-.02em}
+.mission .l{display:block}
+.mission .l + .l{margin-top:.08em}
+.mission .ind{padding-left:1.6em}
+.mission .ind2{padding-left:3.2em}
+.hl{background:var(--c);padding:0 .14em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hl.inv{color:var(--white)}
+.intro p.side{margin:0;max-width:37ch;font-size:18px;line-height:1.5}
+
+/* 3. kunstenaars: inkt-hoofdstuk met index, dan 35/65-splits in vlakke kleurvelden */
+.dark{background:var(--ink);color:var(--white);padding-bottom:0}
+.chapter{margin:0 0 40px;font:500 clamp(48px,6vw,100px)/.92 var(--display);letter-spacing:-.025em}
+.index{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid;border-bottom:2px solid;margin:0 calc(var(--pad)*-1);padding:0;list-style:none}
+.index a{display:block;min-height:140px;padding:16px var(--pad) 16px 16px;border-right:1px solid;text-decoration:none;
+  font:500 clamp(22px,2.4vw,34px)/1.05 var(--display);transition:background .18s,color .18s}
+.index li:first-child a{padding-left:var(--pad)}
+.index li:last-child a{border-right:0}
+.index a:hover,.index a:focus-visible{background:var(--hov);color:var(--ink);outline-offset:-3px}
+
+.split{display:grid;grid-template-columns:minmax(250px,35%) minmax(0,65%);border-top:2px solid var(--ink);background:var(--field);color:var(--ink)}
+.split.rev{grid-template-columns:minmax(0,65%) minmax(250px,35%)}
+.split.rev .portrait{order:2}
+.portrait{position:relative;min-height:560px;overflow:hidden;background:rgba(16,16,20,.12)}
+.portrait img{filter:grayscale(1)}
+.missing{display:grid;place-items:center;font:600 15px var(--body)}
+.copy{padding:clamp(26px,4vw,65px);display:flex;flex-direction:column;gap:22px;min-width:0}
+.field{margin:0;font:600 13px/1.3 var(--body);border-top:2px solid;padding-top:12px}
+.copy h3{margin:24px 0 0;font:500 clamp(48px,6vw,104px)/.92 var(--display);letter-spacing:-.025em;text-wrap:balance}
+.bio{margin:0;max-width:62ch}
+.site{font-weight:600}
+.works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 0;padding:0;list-style:none}
+.img,.portrait{position:relative}
+.credit{position:absolute;left:0;bottom:0;display:none;padding:6px 9px;background:var(--ink);color:var(--white);font:500 12px/1 var(--body);pointer-events:none}
+.work:hover .credit,.work:focus-visible .credit,.portrait:hover .credit{display:block}
+@media (hover:none){.credit{display:block;background:none;padding:6px 8px;font-size:10px;opacity:.75;text-shadow:0 0 3px rgba(0,0,0,.7)}}
+.works figure{margin:0}
+.work{display:block;text-decoration:none}
+.work:hover .img,.work:focus-visible .img{border-color:var(--white)}
+.work:hover b,.work:focus-visible b{text-decoration:underline;text-underline-offset:.18em}
+.works .img{aspect-ratio:4/3;overflow:hidden;background:rgba(16,16,20,.12);border:2px solid var(--ink)}
+.works figcaption{padding-top:8px;font-size:13.5px;line-height:1.4}
+.works figcaption b{font-weight:600}
+
+/* 4. contact: kobalt veld, alleen één knop in het midden */
+.contact{background:var(--cobalt);border-top:2px solid var(--ink);display:grid;place-items:center;padding-top:clamp(48px,6vw,80px);padding-bottom:clamp(48px,6vw,80px)}
+.contact-inner{display:grid;justify-items:center;gap:36px;text-align:center}
+.contact .side{margin:0;max-width:34ch;color:var(--white);font:400 clamp(20px,2vw,26px)/1.35 var(--display);text-wrap:balance}
+.button{display:inline-block;padding:22px 44px;border:2px solid var(--white);color:var(--white);
+  font:500 clamp(28px,3.6vw,48px)/1 var(--display);letter-spacing:-.01em;text-decoration:none;
+  transition:background .16s,color .16s,border-color .16s}
+.button:hover,.button:focus-visible{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+
+@media (max-width:760px){
+  .mission .ind{padding-left:.8em}
+  .section{padding:60px 18px}
+  .intro{grid-template-columns:1fr;gap:25px}
+  .index{grid-template-columns:1fr;margin:0 -18px}
+  .index a,.index li:first-child a{min-height:0;padding:18px;border-right:0;border-bottom:1px solid}
+  .index li:last-child a{border-bottom:0}
+  .split,.split.rev{grid-template-columns:1fr}
+  .split.rev .portrait{order:0}
+  .portrait{min-height:320px;height:90vw;max-height:520px}
+  .copy{padding:28px 18px 42px}
+  .copy h3{font-size:clamp(42px,11vw,80px)}
+  .works{grid-template-columns:1fr 1fr}
+  .works li:first-child{grid-column:1/-1}
+}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+
+<header class="cover">
+  <h1 class="mark" aria-label="xlx">
+    <span class="row" aria-hidden="true"><span class="pre"></span><span class="core">xl<span class="x3">x</span></span><span class="suf"></span></span>
+  </h1>
+</header>
+
+<main>
+<section class="section intro" aria-label="About xlx">
+  <p class="mission">
+    <span class="l"><span class="hl inv" style="--c:var(--ink)">xlx</span> makes <span class="hl" style="--c:var(--amber)">sensory spaces</span></span>
+    <span class="l">in which people briefly</span>
+    <span class="l ind"><span class="hl" style="--c:var(--mint)">look</span>, <span class="hl" style="--c:var(--violet)">listen</span> and <span class="hl" style="--c:var(--coral)">feel</span> differently,</span>
+    <span class="l">and shift how they relate</span>
+    <span class="l ind">to <span class="hl" style="--c:var(--lime)">each other</span>,</span>
+    <span class="l ind">to <span class="hl" style="--c:var(--mint)">the present</span>,</span>
+    <span class="l ind">and to <span class="hl inv" style="--c:var(--cobalt)">the world we want to inhabit in the near future</span>.</span>
+  </p>
+</section>
+
+<section class="section dark" aria-labelledby="artists-h">
+  <h2 class="chapter" id="artists-h">Artists</h2>
+  <ul class="index">
+    <li><a href="#roel" style="--hov:var(--mint)">Roel Heremans</a></li>
+    <li><a href="#stijn" style="--hov:var(--violet)">Stijn Demeulenaere</a></li>
+    <li><a href="#nazanin" style="--hov:var(--coral)">Nazanin Fakoor</a></li>
+  </ul>
+</section>
+
+<article class="split" id="roel" style="--field:var(--mint)">
+  <div class="portrait"><img src="https://res.cloudinary.com/dmbutdgsi/image/upload/f_auto,q_auto,w_1200/v1793367371/portrait_roelheremans__rjeiab.png" alt="Portrait of Roel Heremans"></div>
+  <div class="copy">
+    <p class="field">Sound, composed introspection, neurotechnology</p>
+    <h3>Roel Heremans</h3>
+    <p class="bio">Roel Heremans works with sound, composed introspection and neurotechnology, often through interactive systems shaped by video game culture. In his work, technology becomes a tool for introspection rather than distraction. <i>The NeuroRight Arcades</i> has been shown at Ars Electronica, Espacio Fundación Telefónica Madrid and Science Gallery Monterrey; his work was also presented at Sónar Barcelona, Art Dubai, M HKA and FIBER Festival.</p>
+    <a class="site" href="https://www.roelheremans.com/">roelheremans.com</a>
+    <ul class="works">
+      <li><a class="work" href="https://www.roelheremans.com/works/the-neuroright-arcades"><figure><div class="img"><img loading="lazy" src="https://res.cloudinary.com/dmbutdgsi/image/upload/f_auto,q_auto,w_1200/v1727119955/IMG_9339_3_ijkiee.jpg" alt="Visitors at The NeuroRight Arcades"></div>
+        <figcaption><b>The NeuroRight Arcades</b>, 2022</figcaption></figure></a></li>
+      <li><a class="work" href="https://www.roelheremans.com/works/server-in-space"><figure><div class="img"><img loading="lazy" src="https://res.cloudinary.com/dmbutdgsi/image/upload/f_auto,q_auto,w_1200/v1794490590/server-in-space-installation-red_x2un9a.png" alt="Server in Space, installation with three joysticks and a screen"></div>
+        <figcaption><b>Server in Space</b>, 2025</figcaption></figure></a></li>
+      <li><a class="work" href="https://www.roelheremans.com/works/resonance-of-renewal"><figure><div class="img"><img loading="lazy" src="https://res.cloudinary.com/dmbutdgsi/image/upload/f_auto,q_auto,w_1200/v1794836794/004_36_EHB_01_STARTS_HR_DSC8540_zq6oca.jpg" alt="Resonance of Renewal, light sculpture at Institut Jules Bordet"><span class="credit">Photo: Arthur Los</span></div>
+        <figcaption><b>Resonance of Renewal</b>, 2024</figcaption></figure></a></li>
+    </ul>
+  </div>
+</article>
+
+<article class="split rev" id="stijn" style="--field:var(--violet)">
+  <div class="portrait"><img src="assets/portrait_stijn.jpg" alt="Portrait of Stijn Demeulenaere"><span class="credit">Photo: Tristan Visser</span></div>
+  <div class="copy">
+    <p class="field">Sound art, field recording, spatial and underwater sound</p>
+    <h3>Stijn Demeulenaere</h3>
+    <p class="bio">Stijn Demeulenaere listens to seabeds, wetlands and coastlines to make the questions of our time audible. He works with field recording, spatial sound, histories and scientific insights to create installations, films, compositions and live performances. <i>Sounding Lines</i> was presented at Ars Electronica and ArtScience Museum Singapore. <i>Zijlijn / Linea Lateralis</i> won an honorary mention at the Sound Of The Year awards. <i>Murmur</i>, made with filmmaker Jan Locus, won the Grand Prix at Split Videoart Festival. His work was also presented at Concertgebouw Brugge, Casino Luxembourg, LOOP Barcelona, and FIBER festival.</p>
+    <a class="site" href="https://stijndemeulenaere.be/">stijndemeulenaere.be</a>
+    <ul class="works">
+      <li><a class="work" href="https://stijndemeulenaere.be/soundinglines.html"><figure><div class="img"><img loading="lazy" src="assets/stijn_sounding_lines.jpg" alt="Sounding Lines, wading performance with headphones in the sea"><span class="credit">Photo: Inge Baes</span></div>
+        <figcaption><b>Sounding Lines</b>, Theater aan Zee, 2026</figcaption></figure></a></li>
+      <li><a class="work" href="https://stijndemeulenaere.be/zijlijn.html"><figure><div class="img"><img loading="lazy" src="assets/stijn_zijlijn.jpg" alt="Zijlijn, a visitor looking at a lit glass tube with bubbles"><span class="credit">Photo: Aleksandar Topalovic</span></div>
+        <figcaption><b>Zijlijn / Linea Lateralis</b>, Heard by the Deep, 2023</figcaption></figure></a></li>
+      <li><a class="work" href="https://stijndemeulenaere.be/nigthtu.html"><figure><div class="img"><img loading="lazy" src="assets/stijn_nothings_going_to_happen.jpg" alt="Nothing's going to happen to us, projection in a bunker"><span class="credit">Photo: Stijn Demeulenaere</span></div>
+        <figcaption><b>Nothing's going to happen to us…</b>, 2014</figcaption></figure></a></li>
+    </ul>
+  </div>
+</article>
+
+<article class="split" id="nazanin" style="--field:var(--coral)">
+  <div class="portrait"><img src="assets/portrait_nazanin.jpg" alt="Portrait of Nazanin Fakoor"></div>
+  <div class="copy">
+    <p class="field">Immersive light and sound installations, music theatre</p>
+    <h3>Nazanin Fakoor</h3>
+    <p class="bio">Nazanin Fakoor creates immersive light and sound installations and music theatre. Light is the central material in her practice, through which she explores perception, spatial experience and collective participation.</p>
+    <p class="bio">Her work <i>Rainbow</i>, inspired by Attar's <i>The Conference of the Birds</i>, has been presented at KMSKA, KIKK and Z33, and was adapted in collaboration with Brussels Philharmonic for Scriabin's <i>Poème du Feu</i>. Both <i>Rainbow</i> and her installation <i>Light Drawing</i> are part of the Flemish Community Collection at M HKA.</p>
+    <a class="site" href="https://www.nazaninfakoor.com/">nazaninfakoor.com</a>
+    <ul class="works">
+      <li><a class="work" href="https://www.nazaninfakoor.com/rainbow"><figure><div class="img"><img loading="lazy" src="https://cdn1.artcltn.com/storage/36334/01a11589-6b6c-73a9-b260-d088b6109030/rainbow-nazanin-fakoor-11_orig.jpg" alt="Rainbow, mirror installation"><span class="credit">Photo: Moulay Guissé</span></div>
+        <figcaption><b>Rainbow</b>, 2019</figcaption></figure></a></li>
+      <li><a class="work" href="https://www.nazaninfakoor.com/interplay"><figure><div class="img"><img loading="lazy" src="https://cdn1.artcltn.com/storage/36334/01a11589-6b6c-73a9-b260-d088b6109030/interplay-moulay-guisse-3_orig.jpeg" alt="Interplay, coloured shadows and light"><span class="credit">Photo: Moulay Guissé</span></div>
+        <figcaption><b>Interplay</b>, 2026</figcaption></figure></a></li>
+      <li><a class="work" href="https://www.nazaninfakoor.com/light-drawing"><figure><div class="img"><img loading="lazy" src="https://cdn1.artcltn.com/storage/36334/01a11589-6b6c-73a9-b260-d088b6109030/light-drawing-nazanin-fakoor-bg-08_orig.jpg" alt="Light Drawing, mirror foil and light"><span class="credit">Photo: Bram Groots</span></div>
+        <figcaption><b>Light Drawing</b>, 2016</figcaption></figure></a></li>
+    </ul>
+  </div>
+</article>
+
+<section class="section contact" aria-label="Contact">
+  <div class="contact-inner">
+    <p class="side">An artist-run studio in Brussels for three artists working with sound, light and interaction.</p>
+    <a class="button" href="mailto:studio@roelheremans.com">Contact</a>
+  </div>
+</section>
+</main>
+
+<script>
+/* v4: xlx vast; witte voor- en achtervoegsels komen onregelmatig: flits, stotter, blijven.
+   bxlx -> bxl -> bxlx blijft ongewijzigd. Hard aan/uit, geen overgangen. */
+(() => {
+  const mark = document.querySelector('.mark');
+  const pre = mark.querySelector('.pre'), suf = mark.querySelector('.suf');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const P = { tempo: 1, nervous: 0.65, pause: 1 };   // afgesteld in schets v4 (26.11)
+
+  const WORDS = [['b','nce'], ['','gance'], ['','vate'], ['ec','gy'], ['techn','gy'], ['psych','gy']];
+  const rnd = (a, b) => a + Math.random() * (b - a);
+  const wait = ms => new Promise(r => {
+    const go = () => document.hidden ? document.addEventListener('visibilitychange', go, {once:true}) : setTimeout(r, ms);
+    go();
+  });
+  const t = ms => wait(ms / P.tempo);           // tempo schaalt de woorden
+  const p = ms => wait(ms * P.pause);           // pauze-schuif schaalt de stiltes
+  const on  = ([a, b]) => { pre.textContent = a; suf.textContent = b; };
+  const off = () => { pre.textContent = ''; suf.textContent = ''; };
+
+  const flash = async w => { on(w); await t(rnd(80, 200)); off(); };
+  const stutter = async (w, n) => {
+    for (let i = 0; i < n; i++) {
+      on(w);  await t(rnd(60, 120));
+      off();  if (i < n - 1) await t(rnd(70, 150));
+    }
+  };
+  const hold = async w => { on(w); await t(rnd(800, 1600)); off(); };
+  const stutterHold = async w => { await stutter(w, 2); await t(rnd(70, 130)); on(w); await t(rnd(900, 1400)); off(); };
+
+  const bxl = async () => {
+    on(['b','']);                   await wait(1000);
+    mark.classList.add('gone');     await wait(1200);
+    mark.classList.remove('gone');  await wait(800);
+    off();
+  };
+
+  // kies een ritme; 'nervous' = kans op flits of stotter
+  const pattern = w => {
+    if (Math.random() < P.nervous) return Math.random() < 0.38 ? flash(w) : stutter(w, 2 + Math.floor(Math.random() * 3));
+    return Math.random() < 0.57 ? hold(w) : stutterHold(w);
+  };
+
+  (async () => {
+    await wait(1500);
+    await bxl();
+    let last = -1, sinceBxl = 0;
+    for (;;) {
+      // stilte: meestal kort tot middellang, soms lang
+      await p(Math.random() < 0.15 ? rnd(3000, 5000) : rnd(300, 2500));
+      if (sinceBxl >= WORDS.length && Math.random() < 0.5) { await bxl(); sinceBxl = 0; continue; }
+      let n; do { n = Math.floor(Math.random() * WORDS.length); } while (n === last);
+      last = n; sinceBxl++;
+      await pattern(WORDS[n]);
+    }
+  })();
+})();
+</script>
+</body>
+</html>
