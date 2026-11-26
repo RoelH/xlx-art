@@ -245,8 +245,16 @@ img{display:block;width:100%;height:100%;object-fit:cover}
     return Math.random() < 0.57 ? hold(w) : stutterHold(w);
   };
 
+  // snelle opening: alle woorden één keer kort na elkaar, willekeurige volgorde (±1 s)
+  const burst = async () => {
+    const all = [...WORDS, ['b','']].sort(() => Math.random() - 0.5);
+    for (const w of all) { on(w); await wait(90); off(); await wait(40); }
+  };
+
   (async () => {
-    await wait(1500);
+    await wait(200);
+    await burst();
+    await wait(600);
     await bxl();
     let last = -1, sinceBxl = 0;
     for (;;) {
