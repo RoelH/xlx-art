@@ -124,6 +124,15 @@ img{display:block;width:100%;height:100%;object-fit:cover}
   .works li:first-child{grid-column:1/-1}
 }
 @media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+
+/* scroll-pijltjes (v6 A, 27.11): drie kleine zwarte pijltjes, droog ritme, klikbaar naar #intro */
+.cover{position:relative}
+.down{position:absolute;left:50%;bottom:max(22px,env(safe-area-inset-bottom));transform:translateX(-50%);display:grid;gap:3px;padding:10px;color:var(--ink)}
+.down svg{display:block;width:16px;height:8px}
+.down svg path{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:square}
+.down.anim .a{visibility:hidden}
+.down.anim .a.on{visibility:visible}
+.down.weg{display:none}
 </style>
 </head>
 <body>
@@ -132,10 +141,11 @@ img{display:block;width:100%;height:100%;object-fit:cover}
   <h1 class="mark" aria-label="xlx">
     <span class="row" aria-hidden="true"><span class="pre"></span><span class="core">xl<span class="x3">x</span></span><span class="suf"></span></span>
   </h1>
+  <a class="down" href="#intro" aria-label="Scroll to the introduction"><span class="a"><svg viewBox="0 0 16 8" aria-hidden="true"><path d="M1 1 8 7 15 1"/></svg></span><span class="a"><svg viewBox="0 0 16 8" aria-hidden="true"><path d="M1 1 8 7 15 1"/></svg></span><span class="a"><svg viewBox="0 0 16 8" aria-hidden="true"><path d="M1 1 8 7 15 1"/></svg></span></a>
 </header>
 
 <main>
-<section class="section intro" aria-label="About xlx">
+<section class="section intro" id="intro" aria-label="About xlx">
   <p class="mission">
     <span class="l"><span class="hl inv" style="--c:var(--ink)">xlx</span> makes <span class="hl" style="--c:var(--amber)">sensory spaces</span></span>
     <span class="l">in which people briefly</span>
@@ -193,7 +203,7 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 </article>
 
 <article class="split" id="nazanin" style="--field:var(--coral)">
-  <div class="portrait"><img src="assets/portrait_nazanin.jpg" alt="Portrait of Nazanin Fakoor"></div>
+  <div class="portrait"><img src="assets/portrait_nazanin.jpg" alt="Portrait of Nazanin Fakoor"><span class="credit">Photo: Moulay Guissé</span></div>
   <div class="copy">
     <p class="field">Immersive light and sound installations, music theatre</p>
     <h3>Nazanin Fakoor</h3>
@@ -201,11 +211,11 @@ img{display:block;width:100%;height:100%;object-fit:cover}
     <p class="bio">Her work <i>Rainbow</i>, inspired by Attar's <i>The Conference of the Birds</i>, has been presented at KMSKA, KIKK and Z33, and was adapted in collaboration with Brussels Philharmonic for Scriabin's <i>Poème du Feu</i>. Both <i>Rainbow</i> and her installation <i>Light Drawing</i> are part of the Flemish Community Collection at M HKA.</p>
     <a class="site" href="https://www.nazaninfakoor.com/">nazaninfakoor.com</a>
     <ul class="works">
-      <li><a class="work" href="https://www.nazaninfakoor.com/rainbow"><figure><div class="img"><img loading="lazy" src="assets/nazanin_rainbow.jpg" alt="Rainbow, mirror installation"><span class="credit">Photo: Moulay Guissé</span></div>
+      <li><a class="work" href="https://www.nazaninfakoor.com/rainbow"><figure><div class="img"><img loading="lazy" src="assets/nazanin_rainbow.jpg" alt="Rainbow, visitors in silhouette before coloured light reflections"><span class="credit">Photo: Moulay Guissé</span></div>
         <figcaption><b>Rainbow</b>, 2019</figcaption></figure></a></li>
-      <li><a class="work" href="https://www.nazaninfakoor.com/interplay"><figure><div class="img"><img loading="lazy" src="assets/nazanin_interplay.jpg" alt="Interplay, coloured shadows and light"><span class="credit">Photo: Moulay Guissé</span></div>
+      <li><a class="work" href="https://www.nazaninfakoor.com/interplay"><figure><div class="img"><img loading="lazy" src="assets/nazanin_interplay.jpg" alt="Interplay, coloured paper shapes, light and shadow"><span class="credit">Photo: Jente Waerzeggers</span></div>
         <figcaption><b>Interplay</b>, 2026</figcaption></figure></a></li>
-      <li><a class="work" href="https://www.nazaninfakoor.com/light-drawing"><figure><div class="img"><img loading="lazy" src="assets/nazanin_light_drawing.jpg" alt="Light Drawing, mirror foil and light"><span class="credit">Photo: Bram Groots</span></div>
+      <li><a class="work" href="https://www.nazaninfakoor.com/light-drawing"><figure><div class="img"><img loading="lazy" src="assets/nazanin_light_drawing.jpg" alt="Light Drawing, white lines of reflected light in a dark room"><span class="credit">Photo: Paul McGee</span></div>
         <figcaption><b>Light Drawing</b>, 2016</figcaption></figure></a></li>
     </ul>
   </div>
@@ -303,6 +313,30 @@ img{display:block;width:100%;height:100%;object-fit:cover}
     set(y < .5 ? (x < .5 ? 'var(--coral)' : 'var(--mint)') : (x < .5 ? 'var(--cobalt)' : 'var(--lime)'));
   }, {passive:true});
   document.addEventListener('pointerleave', () => set(''));
+})();
+</script>
+<script>
+/* scroll-pijltjes (v6 A, Roel 27.11): 1-2-3 hard aan, even blijven, hard uit; weg na 40 px scrollen.
+   Reduced motion: stil zichtbaar. Pauzeert als het tabblad verborgen is. */
+(() => {
+  const d = document.querySelector('.down'), as = [...d.querySelectorAll('.a')];
+  addEventListener('scroll', () => d.classList.toggle('weg', scrollY > 40), {passive:true});
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  d.classList.add('anim');
+  const wait = ms => new Promise(r => {
+    const go = () => document.hidden ? document.addEventListener('visibilitychange', go, {once:true}) : setTimeout(r, ms);
+    go();
+  });
+  const rnd = (a, b) => a + Math.random()*(b - a);
+  (async () => {
+    await wait(2200);                       // na de flitsopening
+    for (;;) {
+      for (const a of as) { a.classList.add('on'); await wait(140); }
+      await wait(rnd(700, 1100));
+      as.forEach(a => a.classList.remove('on'));
+      await wait(rnd(1200, 2600));
+    }
+  })();
 })();
 </script>
 </body>
