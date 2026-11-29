@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>xlx.art · documentation</title>
+<meta name="description" content="Documentation of xlx: three artistic trajectories for 2028–2032 and key works by Roel Heremans, Stijn Demeulenaere and Nazanin Fakoor.">
+<link rel="canonical" href="https://xlx.art/documentation/">
+<meta name="theme-color" content="#ffba31">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://xlx.art/documentation/">
+<meta property="og:site_name" content="xlx">
+<meta property="og:title" content="xlx — documentation">
+<meta property="og:description" content="Three artistic trajectories for 2028–2032 and key works by Roel Heremans, Stijn Demeulenaere and Nazanin Fakoor.">
+<meta property="og:image" content="https://xlx.art/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../assets/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/instrument-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<style>
+/* xlx.art/documentation, 29.11.2026. Zelfde huisstijl als de homepage (B³ Electric Editorial). */
+:root{
+  --ink:#101014; --paper:#f5f4f0; --white:#fff; --amber:#ffba31; --cobalt:#3157db;
+  --mint:#89dcca; --violet:#a58bed; --lime:#e0f258; --coral:#f07362;
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Instrument Sans",system-ui,sans-serif;
+  --pad:4.8vw;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.58 var(--body)}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:2px}
+:is(a,button):focus-visible{outline:3px solid var(--cobalt);outline-offset:4px}
+::selection{background:var(--cobalt);color:#fff}
+img{display:block;width:100%;height:100%;object-fit:cover}
+
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px var(--pad);background:var(--amber);border-bottom:2px solid var(--ink)}
+.bar .home{font:300 34px/1 var(--display);text-decoration:none;letter-spacing:-.01em}
+.bar nav{display:flex;flex-wrap:wrap;gap:4px 18px;font:600 14px/1.3 var(--body)}
+.bar nav a{text-decoration:none;border-bottom:2px solid transparent}
+.bar nav a:hover,.bar nav a:focus-visible{border-bottom-color:var(--ink)}
+
+.section{padding:clamp(48px,6vw,96px) var(--pad)}
+.head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:end}
+h1{margin:0;font:500 clamp(52px,8vw,128px)/.9 var(--display);letter-spacing:-.03em}
+.lead{margin:0;max-width:46ch;font:400 clamp(19px,1.6vw,23px)/1.42 var(--display)}
+.parts{list-style:none;margin:clamp(36px,4vw,56px) 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.parts li{padding:16px 16px 20px;border-right:1px solid var(--ink);display:grid;gap:6px;align-content:start}
+.parts li:last-child{border-right:0}
+.parts .n{font:600 13px/1 var(--body)}
+.parts b{font:500 20px/1.12 var(--display)}
+.parts span{font-size:14.5px;line-height:1.45}
+
+.offer{background:var(--ink);color:var(--white)}
+.offer h2,.artist h2{margin:0;font:500 clamp(40px,5vw,84px)/.94 var(--display);letter-spacing:-.025em;text-wrap:balance}
+.offer p{margin:18px 0 0;max-width:60ch}
+.offer ul{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.offer li{padding:8px 14px;border:2px solid var(--white);font:500 18px/1.2 var(--display)}
+
+.artist{background:var(--field);border-top:2px solid var(--ink)}
+.field{margin:0 0 18px;font:600 13px/1.3 var(--body);border-top:2px solid;padding-top:12px;max-width:60ch}
+.traj{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,64px);margin-top:clamp(28px,3vw,44px)}
+.traj h3{margin:0 0 10px;font:600 13px/1.3 var(--body);text-transform:uppercase;letter-spacing:.06em}
+.traj p{margin:0 0 14px;max-width:62ch}
+.steps{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.steps li{display:grid;grid-template-columns:92px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--ink);font-size:15.5px;line-height:1.45}
+.steps b{font:600 15px/1.45 var(--body);font-variant-numeric:tabular-nums}
+
+.works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:clamp(36px,4vw,56px) 0 0;padding:0;list-style:none}
+.works figure{margin:0}
+.works .img{position:relative;aspect-ratio:3/2;overflow:hidden;background:rgba(16,16,20,.12);border:2px solid var(--ink)}
+.credit{position:absolute;left:0;bottom:0;padding:5px 8px;background:var(--ink);color:var(--white);font:500 11.5px/1 var(--body)}
+.works figcaption{padding-top:10px;display:grid;gap:6px}
+.works .t{font:500 22px/1.1 var(--display)}
+.works .y{font:600 13px/1 var(--body)}
+.works p{margin:0;font-size:15px;line-height:1.48}
+.links{display:flex;flex-wrap:wrap;gap:4px 14px;font:600 14px/1.4 var(--body)}
+.links a{text-decoration:underline;text-decoration-thickness:2px}
+.links a:hover,.links a:focus-visible{background:var(--ink);color:var(--white);text-decoration:none}
+
+.foot{background:var(--cobalt);color:var(--white);border-top:2px solid var(--ink);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
+.foot p{margin:0;max-width:52ch;font:400 clamp(18px,1.6vw,22px)/1.4 var(--display)}
+.button{display:inline-block;padding:16px 30px;border:2px solid var(--white);color:var(--white);font:500 clamp(22px,2.4vw,32px)/1 var(--display);text-decoration:none}
+.button:hover,.button:focus-visible{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+
+@media (max-width:960px){
+  .parts{grid-template-columns:1fr 1fr}
+  .parts li{border-bottom:1px solid var(--ink)}
+  .parts li:nth-child(2n){border-right:0}
+}
+@media (max-width:760px){
+  .section{padding:56px 18px}
+  .bar{padding:12px 18px}
+  .head,.traj{grid-template-columns:1fr}
+  .parts{grid-template-columns:1fr}
+  .parts li{border-right:0}
+  .works{grid-template-columns:1fr}
+  .steps li{grid-template-columns:76px 1fr}
+}
+</style>
+</head>
+<body>
+<header class="bar">
+  <a class="home" href="/" aria-label="xlx.art, home">xlx</a>
+  <nav aria-label="On this page">
+    <a href="#roel">Roel Heremans</a>
+    <a href="#stijn">Stijn Demeulenaere</a>
+    <a href="#nazanin">Nazanin Fakoor</a>
+  </nav>
+</header>
+
+<main>
+<section class="section" aria-labelledby="doc-h">
+  <div class="head">
+    <h1 id="doc-h">Documentation</h1>
+    <p class="lead">xlx is an artist-run studio in Brussels for three artists working with sound, light and interaction. From 2028 it gives three practices a shared backbone, while each artist keeps full artistic autonomy.</p>
+  </div>
+  <ol class="parts">
+    <li><span class="n">1</span><b>Three trajectories</b><span>Each artist follows a five-year line of research. xlx produces the new work, with co-producers per project.</span></li>
+    <li><span class="n">2</span><b>Existing work travels</b><span>A business manager and a distribution officer, shared by the three, take care of contracts, touring and follow-up.</span></li>
+    <li><span class="n">3</span><b>A shared work period</b><span>Once a year, two to three weeks: the three work side by side and question each other's research.</span></li>
+    <li><span class="n">4</span><b>One young maker a year</b><span>Guided by the three artists, paid according to fair practice.</span></li>
+    <li><span class="n">5</span><b>Sharing knowledge</b><span>We document how three practices share one structure, so other artists can use the model.</span></li>
+  </ol>
+</section>
+
+<section class="section offer" aria-labelledby="offer-h">
+  <h2 id="offer-h">A shared offer</h2>
+  <p>For art-and-science festivals and museums, xlx offers works of the three artists together, in one programme and through one contact.</p>
+  <ul>
+    <li>The NeuroRight Arcades</li>
+    <li>Sounding Lines</li>
+    <li>Rainbow</li>
+    <li>Interplay</li>
+  </ul>
+</section>
+
+<article class="section artist" id="roel" style="--field:var(--mint)" aria-labelledby="roel-h">
+  <p class="field">Sound, composed introspection, neurotechnology · <a href="https://www.roelheremans.com/">roelheremans.com</a></p>
+  <h2 id="roel-h">Roel Heremans</h2>
+  <div class="traj">
+    <div>
+      <h3>Trajectory 2028–2032: imagination and introspection versus fast technology</h3>
+      <p>Roel Heremans builds on what proved strongest in <i>The NeuroRight Arcades</i>: the interplay between a visitor's personal imagination and a machine. He makes tactile machines with simple hand movements and headphones, which ask people to reflect on themselves in this time and to use their own imagination to act on the installation.</p>
+      <p>His question: how does human feeling relate to technologies that move ever faster and take over ever more? Can we use them to strengthen ourselves, and what are the dangers? Neurotechnology is a means, not a goal: it gives visitors access to their own inner images. The starting point is the machine he developed for <i>Hemispherium: 7 Paradoxes</i>.</p>
+    </div>
+    <ol class="steps" aria-label="Milestones">
+      <li><b>2027</b><span><i>The NeuroRight Arcades</i> in the opening exhibition of Science Gallery Auckland (April–August)</span></li>
+      <li><b>2028</b><span><i>Hemispherium: 7 Paradoxes</i> completed (production Kunstenwerkplaats, with C-TAKT and Werktank) and ready to tour</span></li>
+      <li><b>2028–29</b><span>Prototypes and tests with visitors</span></li>
+      <li><b>2030</b><span>First public try-out</span></li>
+      <li><b>2031</b><span>A new work that can travel</span></li>
+    </ol>
+  </div>
+  <ul class="works">
+    <li><figure>
+      <div class="img"><img loading="lazy" src="../assets/roel_neuroright_arcades.jpg" alt="Visitors at The NeuroRight Arcades"><span class="credit">Photo: Roel Heremans</span></div>
+      <figcaption><span class="y">2022</span><span class="t">The NeuroRight Arcades</span>
+        <p>Five arcade machines with a brain-computer interface and live neurofeedback. Shown at Ars Electronica, KIKK, Science Gallery Monterrey and Espacio Fundación Telefónica Madrid.</p>
+        <span class="links"><a href="https://www.youtube.com/watch?v=RGZp3yO13Lo">Video, Madrid</a><a href="https://www.youtube.com/watch?v=gWERHPdbA5Y">Video</a><a href="https://www.roelheremans.com/works/the-neuroright-arcades">Project page</a></span>
+      </figcaption></figure></li>
+    <li><figure>
+      <div class="img"><img loading="lazy" src="../assets/roel_quartet_a.jpg" alt="Quartet A, visitors with headphones around a mirrored column"><span class="credit">Photo: Nick Chesnaye</span></div>
+      <figcaption><span class="y">2019</span><span class="t">Quartet A</span>
+        <p>An Interactive Imagination Composition for four visitors with headphones around a mirror construction, about algorithm-driven perception and fleeting moments of real connection. De Brakke Grond, Amsterdam.</p>
+        <span class="links"><a href="https://www.roelheremans.com/works/quartet-a">Project page</a></span>
+      </figcaption></figure></li>
+    <li><figure>
+      <div class="img"><img loading="lazy" src="../assets/roel_resonance_of_renewal.jpg" alt="Resonance of Renewal, light sculpture at Institut Jules Bordet"><span class="credit">Photo: Arthur Los</span></div>
+      <figcaption><span class="y">2024</span><span class="t">Resonance of Renewal</span>
+        <p>Permanent interactive light sculpture in the shape of a double Möbius ring, at the Institut Jules Bordet in Brussels.</p>
+        <span class="links"><a href="https://www.youtube.com/watch?v=sO3lnwoII5k">Video</a><a href="https://www.roelheremans.com/works/resonance-of-renewal">Project page</a></span>
+      </figcaption></figure></li>
+  </ul>
+</article>
+
+<article class="section artist" id="stijn" style="--field:var(--violet)" aria-labelledby="stijn-h">
+  <p class="field">Sound art, field recording, spatial and underwater sound · <a href="https://stijndemeulenaere.be/">stijndemeulenaere.be</a></p>
+  <h2 id="stijn-h">Stijn Demeulenaere</h2>
+  <div class="traj">
+    <div>
+      <h3>Trajectory 2028–2032: sound as a lens on the questions of our time</h3>
+      <p>Stijn Demeulenaere researches how we give meaning to the world through sound, and what sound can tell us about that world. Ecological, economic and geopolitical questions often surface along the way. He creates experiences that do not tell stories but ask the listener questions, aiming at a more bodily, fluid understanding.</p>
+      <p>The form follows the research: installation, performance, concert, film, or something in between. Listening is personal, so the research also draws on biology, acoustic ecology and the social sciences. He alternates his own productions with co-creations with musicians and choreographers.</p>
+    </div>
+    <ol class="steps" aria-label="Milestones">
+      <li><b>2026</b><span>Start of an acoustic research into polar regions, glaciers and the Arctic Ocean, with a residency in Iceland</span></li>
+      <li><b>2028</b><span>A new album in the <i>Latitudes</i> series; <i>Sounding Lines</i> and <i>Zijlijn</i> on tour</span></li>
+      <li><b>ongoing</b><span>Research into underwater sound and marine habitats</span></li>
+      <li><b>2030</b><span>A new creation from the polar research</span></li>
+    </ol>
+  </div>
+  <ul class="works">
+    <li><figure>
+      <div class="img"><img loading="lazy" src="../assets/stijn_sounding_lines.jpg" alt="Sounding Lines, wading performance with headphones in the sea"><span class="credit">Photo: Inge Baes</span></div>
+      <figcaption><span class="y">2025</span><span class="t">Sounding Lines</span>
+        <p>The sound of the seabed, oil, wind and oyster reefs, as a binaural wading version in the sea, an 8-channel installation and a live set. Ars Electronica, ArtScience Museum Singapore, Theater aan Zee.</p>
+        <span class="links"><a href="https://vimeo.com/1102822429">Teaser</a><a href="https://vimeo.com/1122735244">Wading version</a><a href="https://stijndemeulenaere.be/soundinglines.html">Project page</a></span>
+      </figcaption></figure></li>
+    <li><figure>
+      <div class="img"><img loading="lazy" src="../assets/stijn_zijlijn.jpg" alt="Zijlijn, a visitor looking at a lit glass tube with bubbles"><span class="credit">Photo: Aleksandar Topalovic</span></div>
+      <figcaption><span class="y">2021</span><span class="t">Zijlijn / Linea Lateralis</span>
+        <p>Six loudspeakers on a line, with the underwater sound of the North Sea; the visitor is the fader. Honorary mention at the Sound Of The Year awards.</p>
+        <span class="links"><a href="https://vimeo.com/797996250">Video</a><a href="https://soundcloud.com/stijn-demeulenaere/zijlijn-stereo-excerpt">Audio</a><a href="https://stijndemeulenaere.be/zijlijn.html">Project page</a></span>
+      </figcaption></figure></li>
+    <li><figure>
+      <div class="img"><img loading="lazy" src="../assets/stijn_nothings_going_to_happen.jpg" alt="Nothing's going to happen to us, projection in a bunker"><span class="credit">Photo: Stijn Demeulenaere</span></div>
+      <figcaption><span class="y">2014</span><span class="t">Nothing's going to happen to us…</span>
+        <p>Quadraphonic installation about memory and war, in a bunker of the Atlantic Wall. Finalist of the LOOP Discovery Award 2016.</p>
+        <span class="links"><a href="https://vimeo.com/785837109">Trailer</a><a href="https://stijndemeulenaere.be/nigthtu.html">Project page</a></span>
+      </figcaption></figure></li>
+  </ul>
+</article>
+
+<article class="section artist" id="nazanin" style="--field:var(--coral)" aria-labelledby="nazanin-h">
+  <p class="field">Immersive light and sound installations, music theatre · <a href="https://www.nazaninfakoor.com/">nazaninfakoor.com</a></p>
+  <h2 id="nazanin-h">Nazanin Fakoor</h2>
+  <div class="traj">
+    <div>
+      <h3>Trajectory 2028–2032: light, darkness and colour</h3>
+      <p>Nazanin Fakoor researches perception, collective experience and how light and colours relate to each other, in space and in meaning. She works with light as artistic material, and explores how the absence of light, darkness and shadow shape our perception of space and time. Her question: how can abstract themes such as freedom and hope be experienced through the senses, physically and collectively?</p>
+      <p>The form grows from the research: light installation, scenography, visual composition for the stage, music theatre, performance or autonomous visual work. In the coming years she makes more room for co-creation with composers and musicians.</p>
+    </div>
+    <ol class="steps" aria-label="Milestones">
+      <li><b>2028</b><span>Research, and a new co-creation with musicians: <i>Four Walls – Water stands at the lips</i> (in development)</span></li>
+      <li><b>2028</b><span><i>Rainbow</i>, <i>Interplay</i> and <i>Light Drawing</i> on tour</span></li>
+      <li><b>2029</b><span>First presentations of the research into light and darkness</span></li>
+      <li><b>2030</b><span>A new multidisciplinary creation</span></li>
+    </ol>
+  </div>
+  <ul class="works">
+    <li><figure>
+      <div class="img"><img loading="lazy" src="../assets/nazanin_rainbow.jpg" alt="Rainbow, visitors in silhouette before coloured light reflections"><span class="credit">Photo: Moulay Guissé</span></div>
+      <figcaption><span class="y">2019</span><span class="t">Rainbow</span>
+        <p>Music theatre and immersive installation with a rotating mirror construction, after Attar's <i>The Conference of the Birds</i>. KMSKA, KIKK, Z33; with Brussels Philharmonic (2025). Flemish Community Collection, M HKA.</p>
+        <span class="links"><a href="https://vimeo.com/342958735">Installation</a><a href="https://vimeo.com/343611407">Music theatre</a><a href="https://www.nazaninfakoor.com/rainbow">Project page</a></span>
+      </figcaption></figure></li>
+    <li><figure>
+      <div class="img"><img loading="lazy" src="../assets/nazanin_interplay.jpg" alt="Interplay, coloured paper shapes, light and shadow"><span class="credit">Photo: Jente Waerzeggers</span></div>
+      <figcaption><span class="y">2026</span><span class="t">Interplay</span>
+        <p>Immersive installation with video, coloured shadows and light; music by Claire Bourdet.</p>
+        <span class="links"><a href="https://vimeo.com/1158720331">Video</a><a href="https://www.nazaninfakoor.com/interplay">Project page</a></span>
+      </figcaption></figure></li>
+    <li><figure>
+      <div class="img"><img loading="lazy" src="../assets/nazanin_light_drawing.jpg" alt="Light Drawing, white lines of reflected light in a dark room"><span class="credit">Photo: Paul McGee</span></div>
+      <figcaption><span class="y">2016</span><span class="t">Light Drawing</span>
+        <p>Interactive installation with mirror foil, light and airflow. Flemish Community Collection, M HKA.</p>
+        <span class="links"><a href="https://vimeo.com/201032797">Video</a><a href="https://www.nazaninfakoor.com/light-drawing">Project page</a></span>
+      </figcaption></figure></li>
+  </ul>
+</article>
+
+<section class="section foot" aria-label="Contact">
+  <p>An artist-run studio in Brussels for three artists working with sound, light and interaction.</p>
+  <div class="btns">
+    <a class="button" href="/">xlx.art</a>
+    <a class="button" href="mailto:studio@roelheremans.com">Contact</a>
+  </div>
+</section>
+</main>
+</body>
+</html>
