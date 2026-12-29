@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>xlx.art</title>
+<meta content="xlx est un studio bruxellois dirigé par les artistes Roel Heremans, Stijn Demeulenaere et Nazanin Fakoor." name="description"/>
+<link href="https://xlx.art/fr/" rel="canonical"/>
+<meta content="#ffba31" name="theme-color"/>
+<link href="/favicon.ico" rel="icon" sizes="32x32"/>
+<link href="/icon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<meta content="website" property="og:type"/>
+<meta content="https://xlx.art/fr/" property="og:url"/>
+<meta content="xlx" property="og:site_name"/>
+<meta content="xlx — studio d’artistes à Bruxelles" property="og:title"/>
+<meta content="xlx est un studio bruxellois dirigé par les artistes Roel Heremans, Stijn Demeulenaere et Nazanin Fakoor." property="og:description"/>
+<meta content="https://xlx.art/assets/og-image.jpg" property="og:image"/>
+<meta content="image/jpeg" property="og:image:type"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="xlx dans une mosaïque de carrés de couleur au-dessus de trois œuvres, Sounding Lines, The NeuroRight Arcades et Interplay" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link as="font" crossorigin="" href="/assets/fonts/bricolage-latin.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="/assets/fonts/instrument-latin.woff2" rel="preload" type="font/woff2"/>
+<link href="/assets/fonts/fonts.css" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "xlx", "url": "https://xlx.art/", "logo": "https://xlx.art/assets/icon-512.png", "description": "À Bruxelles, trois artistes dirigent un studio où ils travaillent le son, la lumière et l’interaction.", "email": "studio@roelheremans.com", "location": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "Bruxelles", "addressCountry": "BE"}}, "member": [{"@type": "Person", "name": "Roel Heremans", "url": "https://www.roelheremans.com/"}, {"@type": "Person", "name": "Stijn Demeulenaere", "url": "https://stijndemeulenaere.be/"}, {"@type": "Person", "name": "Nazanin Fakoor", "url": "https://www.nazaninfakoor.com/"}]}</script>
+<style>
+/* xlx.art, 24–26.11.2026. Stijl: B³ Electric Editorial. */
+:root{
+  --ink:#101014; --paper:#f5f4f0; --white:#fff; --amber:#ffba31; --cobalt:#3157db;
+  --mint:#89dcca; --violet:#a58bed; --lime:#e0f258; --coral:#f07362;
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Instrument Sans",system-ui,sans-serif;
+  --pad:4.8vw;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.58 var(--body)}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:2px}
+:is(a,button):focus-visible{outline:3px solid var(--cobalt);outline-offset:4px}
+::selection{background:var(--cobalt);color:#fff}
+img{display:block;width:100%;height:100%;object-fit:cover}
+
+/* 1. cover: amber, alleen xlx klein in het midden; woorden wit, hard aan en uit */
+.cover{height:100svh;display:grid;place-items:center;background:var(--amber);
+  border-bottom:2px solid var(--ink);container-type:inline-size;overflow-x:clip;padding:0 18px}
+.mark{width:100%;margin:0;font:300 min(72px,12cqi)/1 var(--display);letter-spacing:-.02em;user-select:none}
+.mark .row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:baseline;white-space:pre}
+.pre,.suf{display:flex;align-items:baseline;min-width:0;color:var(--white)}
+.pre{justify-content:flex-end}
+.mark.gone .x3{visibility:hidden}
+
+/* 2. missie: papier, links uitgelijnd, smalle uitleg rechts */
+.section{padding:clamp(60px,8vw,132px) var(--pad)}
+.intro{display:block}
+/* missie als overzicht: één gedachte per regel, kernwoorden in vlakke kleurvelden */
+.mission{margin:0;font:400 clamp(28px,3.4vw,56px)/1.12 var(--display);letter-spacing:-.02em}
+.mission .l{display:block}
+.mission .l + .l{margin-top:.08em}
+.mission .ind{padding-left:1.6em}
+.mission .ind2{padding-left:3.2em}
+.hl{background:var(--c);padding:0 .14em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hl.inv{color:var(--white)}
+.intro p.side{margin:0;max-width:37ch;font-size:18px;line-height:1.5}
+
+/* 3. kunstenaars: inkt-hoofdstuk met index, dan 35/65-splits in vlakke kleurvelden */
+.dark{background:var(--ink);color:var(--white);padding-bottom:0}
+.chapter{margin:0 0 40px;font:500 clamp(48px,6vw,100px)/.92 var(--display);letter-spacing:-.025em}
+.index{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid;border-bottom:2px solid;margin:0 calc(var(--pad)*-1);padding:0;list-style:none}
+.index a{display:block;min-height:140px;padding:16px var(--pad) 16px 16px;border-right:1px solid;text-decoration:none;
+  font:500 clamp(22px,2.4vw,34px)/1.05 var(--display);transition:background .18s,color .18s}
+.index li:first-child a{padding-left:var(--pad)}
+.index li:last-child a{border-right:0}
+.index a:hover,.index a:focus-visible{background:var(--hov);color:var(--ink);outline-offset:-3px}
+
+.split{display:grid;grid-template-columns:minmax(250px,35%) minmax(0,65%);border-top:2px solid var(--ink);background:var(--field);color:var(--ink)}
+.split.rev{grid-template-columns:minmax(0,65%) minmax(250px,35%)}
+.split.rev .portrait{order:2}
+.portrait{position:relative;min-height:560px;overflow:hidden;background:rgba(16,16,20,.12)}
+.portrait img{filter:grayscale(1)}
+.missing{display:grid;place-items:center;font:600 15px var(--body)}
+.copy{padding:clamp(26px,4vw,65px);display:flex;flex-direction:column;gap:22px;min-width:0}
+.field{margin:0;font:600 13px/1.3 var(--body);border-top:2px solid;padding-top:12px}
+.copy h3{margin:24px 0 0;font:500 clamp(48px,6vw,104px)/.92 var(--display);letter-spacing:-.025em;text-wrap:balance}
+.bio{margin:0;max-width:62ch}
+.site{font-weight:600}
+.works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 0;padding:0;list-style:none}
+.img,.portrait{position:relative}
+.credit{position:absolute;left:0;bottom:0;display:none;padding:6px 9px;background:var(--ink);color:var(--white);font:500 12px/1 var(--body);pointer-events:none}
+.work:hover .credit,.work:focus-visible .credit,.portrait:hover .credit{display:block}
+@media (hover:none){.credit{display:block;background:none;padding:6px 8px;font-size:10px;opacity:.75;text-shadow:0 0 3px rgba(0,0,0,.7)}}
+.works figure{margin:0}
+.work{display:block;text-decoration:none}
+.work:hover .img,.work:focus-visible .img{border-color:var(--white)}
+.work:hover b,.work:focus-visible b{text-decoration:underline;text-underline-offset:.18em}
+.works .img{aspect-ratio:3/2;overflow:hidden;background:rgba(16,16,20,.12);border:2px solid var(--ink)}
+.works figcaption{padding-top:8px;font-size:13.5px;line-height:1.4}
+.works figcaption b{font-weight:600}
+
+/* 4. contact: kobalt veld, alleen één knop in het midden */
+.contact{background:var(--cobalt);border-top:2px solid var(--ink);display:grid;place-items:center;padding-top:clamp(48px,6vw,80px);padding-bottom:clamp(48px,6vw,80px)}
+.contact-inner{display:grid;justify-items:center;gap:36px;text-align:center}
+.contact .side{margin:0;max-width:34ch;color:var(--white);font:400 clamp(20px,2vw,26px)/1.35 var(--display);text-wrap:balance}
+.button{display:inline-block;padding:22px 44px;border:2px solid var(--white);color:var(--white);
+  font:500 clamp(28px,3.6vw,48px)/1 var(--display);letter-spacing:-.01em;text-decoration:none;
+  transition:background .16s,color .16s,border-color .16s}
+.button:hover,.button:focus-visible{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.doclink{color:var(--white);font:600 15px/1.3 var(--body);margin-top:-12px}
+.doclink:hover,.doclink:focus-visible{background:var(--lime);color:var(--ink);text-decoration:none}
+
+@media (max-width:760px){
+  .mission .ind{padding-left:.8em}
+  .section{padding:60px 18px}
+  .intro{grid-template-columns:1fr;gap:25px}
+  .index{grid-template-columns:1fr;margin:0 -18px}
+  .index a,.index li:first-child a{min-height:0;padding:18px;border-right:0;border-bottom:1px solid}
+  .index li:last-child a{border-bottom:0}
+  .split,.split.rev{grid-template-columns:1fr}
+  .split.rev .portrait{order:0}
+  .portrait{min-height:320px;height:90vw;max-height:520px}
+  .copy{padding:28px 18px 42px}
+  .copy h3{font-size:clamp(42px,11vw,80px)}
+  .works{grid-template-columns:1fr 1fr}
+  .works li:first-child{grid-column:1/-1}
+}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+
+/* scroll-pijltjes (v6 A, 27.11): drie kleine zwarte pijltjes, droog ritme, klikbaar naar #intro */
+.cover{position:relative}
+.down{position:absolute;left:50%;bottom:max(22px,env(safe-area-inset-bottom));transform:translateX(-50%);display:grid;gap:3px;padding:10px;color:var(--ink)}
+.down svg{display:block;width:16px;height:8px}
+.down svg path{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:square}
+.down.anim .a{visibility:hidden}
+.down.anim .a.on{visibility:visible}
+.down.weg{display:none}
+.taal{position:fixed;z-index:20;right:24px;top:24px;display:flex;align-items:center;font:400 14px/18px "Instrument Sans",sans-serif;color:var(--ink,#101014);white-space:nowrap;gap:0;letter-spacing:normal}
+.taal a{display:block;color:inherit;text-decoration:none;padding:11px 6px;margin:-11px 0;font:inherit;min-width:26px;text-align:center;outline-offset:0}
+.taal a:last-child{margin-right:-6px}
+.taal a[aria-current],.taal a:focus-visible{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+@media(hover:hover){.taal a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}}
+.taal a:focus-visible{outline:2px solid currentColor}
+.taal.wit{color:white}
+.taal.foto{text-shadow:0 0 2px #101014,0 0 5px #101014,0 0 8px #101014}
+.taal.tekst{text-shadow:0 0 2px var(--vlak),0 0 4px var(--vlak),0 0 6px var(--vlak)}
+@media(max-width:760px){.taal{right:16px;top:16px}}
+@media print{.taal{display:none}}
+
+    .intro .mission{overflow-wrap:break-word}
+    .mission .l{text-wrap:balance}
+    @media(min-width:761px){html:not([lang=en]) .mission{font-size:clamp(27px,3.14vw,56px)}}
+    @media(max-width:760px){.copy h3{font-size:min(10.3vw,78px)}.mission{font-size:clamp(21px,6.35vw,28px)}}
+
+    
+.copy p.bio+.bio{margin-top:-8px}
+.copy p.bio{max-width:60ch;text-wrap:pretty}
+.copy .field,.contact .side{text-wrap:balance}
+@media(min-width:761px){.portrait img{position:absolute;inset:0}}
+</style>
+<meta content="fr_BE" property="og:locale"/><link href="https://xlx.art/" hreflang="nl" rel="alternate"/><link href="https://xlx.art/en/" hreflang="en" rel="alternate"/><link href="https://xlx.art/fr/" hreflang="fr" rel="alternate"/><link href="https://xlx.art/" hreflang="x-default" rel="alternate"/></head>
+<body><div aria-label="Langue" class="taal" role="navigation"><a aria-label="Nederlands" href="/" hreflang="nl" lang="nl">nl</a><span aria-hidden="true">/</span><a aria-label="English" href="/en/" hreflang="en" lang="en">eng</a><span aria-hidden="true">/</span><a aria-current="page" aria-label="Français" href="/fr/" hreflang="fr" lang="fr">fr</a></div>
+<header class="cover">
+<h1 aria-label="xlx" class="mark">
+<span aria-hidden="true" class="row"><span class="pre"></span><span class="core">xl<span class="x3">x</span></span><span class="suf"></span></span>
+</h1>
+<a aria-label="Aller à l’introduction" class="down" href="#intro"><span class="a"><svg aria-hidden="true" viewbox="0 0 16 8"><path d="M1 1 8 7 15 1"></path></svg></span><span class="a"><svg aria-hidden="true" viewbox="0 0 16 8"><path d="M1 1 8 7 15 1"></path></svg></span><span class="a"><svg aria-hidden="true" viewbox="0 0 16 8"><path d="M1 1 8 7 15 1"></path></svg></span></a>
+</header>
+<main>
+<section aria-label="À propos de xlx" class="section intro" id="intro">
+<p class="mission">
+<span class="l"><span class="hl inv" style="--c:var(--ink)">xlx</span> crée des <span class="hl" style="--c:var(--amber)">espaces sensoriels</span></span>
+<span class="l">où, un instant,</span>
+<span class="l ind">on <span class="hl" style="--c:var(--mint)">regarde</span>, <span class="hl" style="--c:var(--violet)">écoute</span> et <span class="hl" style="--c:var(--coral)">ressent</span> autrement,</span>
+<span class="l">et où se transforme notre rapport</span>
+<span class="l ind"><span class="hl" style="--c:var(--lime)">aux autres</span>,</span>
+<span class="l ind"><span class="hl" style="--c:var(--mint)">au présent</span></span>
+<span class="l ind">et <span class="hl inv" style="--c:var(--cobalt)">au monde que nous voulons habiter dans un avenir proche</span>.</span>
+</p>
+</section>
+<section aria-labelledby="artists-h" class="section dark">
+<h2 class="chapter" id="artists-h">Artistes</h2>
+<ul class="index">
+<li><a href="#roel" style="--hov:var(--mint)">Roel Heremans</a></li>
+<li><a href="#stijn" style="--hov:var(--violet)">Stijn Demeulenaere</a></li>
+<li><a href="#nazanin" style="--hov:var(--coral)">Nazanin Fakoor</a></li>
+</ul>
+</section>
+<article class="split" id="roel" style="--field:var(--mint)">
+<div class="portrait"><img alt="Portrait de Roel Heremans" src="/assets/portrait_roel.jpg"/><span class="credit">Photo : Caroline Lessire</span></div>
+<div class="copy">
+<p class="field">Son, introspection composée, neurotechnologie</p>
+<h3>Roel Heremans</h3>
+<p class="bio">Roel Heremans travaille le son, l’introspection composée et la neurotechnologie. Il conçoit souvent des dispositifs interactifs inspirés de la culture du jeu vidéo. La technologie, si souvent source de distraction, devient dans son travail un outil d’introspection.</p><p class="bio"><i>The NeuroRight Arcades</i> a été présenté à Ars Electronica, à l’Espacio Fundación Telefónica à Madrid et à la Science Gallery de Monterrey. Ses œuvres ont aussi été présentées à Sónar à Barcelone, à Art Dubai, au M HKA et au FIBER Festival.</p>
+<a class="site" href="https://www.roelheremans.com/">roelheremans.com</a>
+<ul class="works">
+<li><a class="work" href="https://www.roelheremans.com/works/the-neuroright-arcades"><figure><div class="img"><img alt="Visiteurs devant les bornes de The NeuroRight Arcades" loading="lazy" src="/assets/roel_neuroright_arcades.jpg"/><span class="credit">Photo : Roel Heremans</span></div>
+<figcaption><b>The NeuroRight Arcades</b>, 2022</figcaption></figure></a></li>
+<li><a class="work" href="https://www.roelheremans.com/works/quartet-a"><figure><div class="img"><img alt="Quartet A, visiteurs autour d’une colonne réfléchissante, casque sur les oreilles" loading="lazy" src="/assets/roel_quartet_a.jpg"/><span class="credit">Photo : Nick Chesnaye</span></div>
+<figcaption><b>Quartet A</b>, 2019</figcaption></figure></a></li>
+<li><a class="work" href="https://www.roelheremans.com/works/resonance-of-renewal"><figure><div class="img"><img alt="Resonance of Renewal, sculpture lumineuse à l’Institut Jules Bordet" loading="lazy" src="/assets/roel_resonance_of_renewal.jpg"/><span class="credit">Photo : Arthur Los</span></div>
+<figcaption><b>Resonance of Renewal</b>, 2024</figcaption></figure></a></li>
+</ul>
+</div>
+</article>
+<article class="split rev" id="stijn" style="--field:var(--violet)">
+<div class="portrait"><img alt="Portrait de Stijn Demeulenaere" src="/assets/portrait_stijn.jpg"/><span class="credit">Photo : Tristan Visser</span></div>
+<div class="copy">
+<p class="field">Art sonore, prise de son sur le terrain, son spatialisé et sous-marin</p>
+<h3>Stijn Demeulenaere</h3>
+<p class="bio">Stijn Demeulenaere écoute les fonds marins, les zones humides et les littoraux pour rendre audibles les questions de notre temps. Il mêle enregistrements de terrain, son spatialisé, récits du passé et connaissances scientifiques dans ses installations, films, compositions et performances.</p><p class="bio"><i>Sounding Lines</i> a été présenté à Ars Electronica et à l’ArtScience Museum de Singapour. <i>Zijlijn / Linea Lateralis</i> a reçu une mention honorable aux Sound of the Year Awards. <i>Murmur</i>, réalisé avec le cinéaste Jan Locus, a remporté le Grand Prix du Split Videoart Festival. Son travail a aussi été présenté au Concertgebouw de Bruges, au Casino Luxembourg, à LOOP Barcelona et au FIBER Festival.</p>
+<a class="site" href="https://stijndemeulenaere.be/">stijndemeulenaere.be</a>
+<ul class="works">
+<li><a class="work" href="https://stijndemeulenaere.be/soundinglines.html"><figure><div class="img"><img alt="Sounding Lines, les participants avancent dans la mer, casque sur les oreilles" loading="lazy" src="/assets/stijn_sounding_lines.jpg"/><span class="credit">Photo : Inge Baes</span></div>
+<figcaption><b>Sounding Lines</b>, Theater aan Zee, 2026</figcaption></figure></a></li>
+<li><a class="work" href="https://stijndemeulenaere.be/zijlijn.html"><figure><div class="img"><img alt="Zijlijn, un visiteur observe les bulles dans un tube de verre éclairé" loading="lazy" src="/assets/stijn_zijlijn.jpg"/><span class="credit">Photo : Aleksandar Topalovic</span></div>
+<figcaption><b>Zijlijn / Linea Lateralis</b>, Heard by the Deep, 2023</figcaption></figure></a></li>
+<li><a class="work" href="https://stijndemeulenaere.be/nigthtu.html"><figure><div class="img"><img alt="Nothing's going to happen to us, projection dans un bunker" loading="lazy" src="/assets/stijn_nothings_going_to_happen.jpg"/><span class="credit">Photo : Stijn Demeulenaere</span></div>
+<figcaption><b>Nothing's going to happen to us…</b>, 2014</figcaption></figure></a></li>
+</ul>
+</div>
+</article>
+<article class="split" id="nazanin" style="--field:var(--coral)">
+<div class="portrait"><img alt="Portrait de Nazanin Fakoor" src="/assets/portrait_nazanin.jpg"/><span class="credit">Photo : Moulay Guissé</span></div>
+<div class="copy">
+<p class="field">Installations immersives de lumière et de son, théâtre musical</p>
+<h3>Nazanin Fakoor</h3>
+<p class="bio">Nazanin Fakoor crée des installations immersives de lumière et de son ainsi que des spectacles de théâtre musical. La lumière est son matériau de prédilection. Elle lui permet d’explorer la perception, l’expérience de l’espace et la participation collective.</p>
+<p class="bio">Son œuvre <i>Rainbow</i>, inspirée de <i>La Conférence des oiseaux</i> d’Attar, a été présentée au KMSKA, à KIKK et à Z33. En collaboration avec le Brussels Philharmonic, elle l’a adaptée pour le <i>Poème du Feu</i> de Scriabine. <i>Rainbow</i> et son installation <i>Light Drawing</i> font partie de la collection de la Communauté flamande au M HKA.</p>
+<a class="site" href="https://www.nazaninfakoor.com/">nazaninfakoor.com</a>
+<ul class="works">
+<li><a class="work" href="https://www.nazaninfakoor.com/rainbow"><figure><div class="img"><img alt="Rainbow, silhouettes de visiteurs devant des reflets de lumière colorée" loading="lazy" src="/assets/nazanin_rainbow.jpg"/><span class="credit">Photo : Moulay Guissé</span></div>
+<figcaption><b>Rainbow</b>, 2019</figcaption></figure></a></li>
+<li><a class="work" href="https://www.nazaninfakoor.com/interplay"><figure><div class="img"><img alt="Interplay, formes en papier coloré, lumière et ombre" loading="lazy" src="/assets/nazanin_interplay.jpg"/><span class="credit">Photo : Jente Waerzeggers</span></div>
+<figcaption><b>Interplay</b>, 2026</figcaption></figure></a></li>
+<li><a class="work" href="https://www.nazaninfakoor.com/light-drawing"><figure><div class="img"><img alt="Light Drawing, lignes blanches de lumière réfléchie dans une pièce sombre" loading="lazy" src="/assets/nazanin_light_drawing.jpg"/><span class="credit">Photo : Paul McGee</span></div>
+<figcaption><b>Light Drawing</b>, 2017</figcaption></figure></a></li>
+</ul>
+</div>
+</article>
+<section aria-label="Contact" class="section contact">
+<div class="contact-inner">
+<p class="side">À Bruxelles, trois artistes dirigent un studio où ils travaillent le son, la lumière et l’interaction.</p>
+<a class="button" href="mailto:studio@roelheremans.com">Contact</a>
+<a class="doclink" href="/fr/documentation/">Documentation</a>
+</div>
+</section>
+</main>
+<script>
+/* v4: xlx vast; witte voor- en achtervoegsels komen onregelmatig: flits, stotter, blijven.
+   bxlx -> bxl -> bxlx blijft ongewijzigd. Hard aan/uit, geen overgangen. */
+(() => {
+  const mark = document.querySelector('.mark');
+  const pre = mark.querySelector('.pre'), suf = mark.querySelector('.suf');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const P = { tempo: 1, nervous: 0.65, pause: 1 };   // afgesteld in schets v4 (26.11)
+
+  const WORDS = [['b','nce'], ['','gance'], ['','vate'], ['ec','gy'], ['techn','gy'], ['psych','gy']];
+  const rnd = (a, b) => a + Math.random() * (b - a);
+  const wait = ms => new Promise(r => {
+    const go = () => document.hidden ? document.addEventListener('visibilitychange', go, {once:true}) : setTimeout(r, ms);
+    go();
+  });
+  const t = ms => wait(ms / P.tempo);           // tempo schaalt de woorden
+  const p = ms => wait(ms * P.pause);           // pauze-schuif schaalt de stiltes
+  const on  = ([a, b]) => { pre.textContent = a; suf.textContent = b; };
+  const off = () => { pre.textContent = ''; suf.textContent = ''; };
+
+  const flash = async w => { on(w); await t(rnd(80, 200)); off(); };
+  const stutter = async (w, n) => {
+    for (let i = 0; i < n; i++) {
+      on(w);  await t(rnd(60, 120));
+      off();  if (i < n - 1) await t(rnd(70, 150));
+    }
+  };
+  const hold = async w => { on(w); await t(rnd(800, 1600)); off(); };
+  const stutterHold = async w => { await stutter(w, 2); await t(rnd(70, 130)); on(w); await t(rnd(900, 1400)); off(); };
+
+  const bxl = async () => {
+    on(['b','']);                   await wait(1000);
+    mark.classList.add('gone');     await wait(1200);
+    mark.classList.remove('gone');  await wait(800);
+    off();
+  };
+
+  // kies een ritme; 'nervous' = kans op flits of stotter
+  const pattern = w => {
+    if (Math.random() < P.nervous) return Math.random() < 0.38 ? flash(w) : stutter(w, 2 + Math.floor(Math.random() * 3));
+    return Math.random() < 0.57 ? hold(w) : stutterHold(w);
+  };
+
+  // snelle opening: alle woorden één keer kort na elkaar, willekeurige volgorde (±1 s)
+  const burst = async () => {
+    const all = [...WORDS, ['b','']].sort(() => Math.random() - 0.5);
+    for (const w of all) { on(w); await wait(90); off(); await wait(40); }
+  };
+
+  (async () => {
+    await wait(200);
+    await burst();
+    await wait(600);
+    await bxl();
+    let last = -1, sinceBxl = 0;
+    for (;;) {
+      // stilte: meestal kort tot middellang, soms lang
+      await p(Math.random() < 0.15 ? rnd(3000, 5000) : rnd(300, 2500));
+      if (sinceBxl >= WORDS.length && Math.random() < 0.5) { await bxl(); sinceBxl = 0; continue; }
+      let n; do { n = Math.floor(Math.random() * WORDS.length); } while (n === last);
+      last = n; sinceBxl++;
+      await pattern(WORDS[n]);
+    }
+  })();
+})();
+</script>
+<script>
+/* v8 (26.11, Roel: variant A "zones"): op een computer met muis springt de cover hard
+   tussen vlakke huisstijlkleuren, geen tussentinten. Midden amber (cirkel), kwadranten:
+   linksboven coral, rechtsboven mint, linksonder kobalt, rechtsonder lime.
+   Gsm/tablet en prefers-reduced-motion: amber blijft. Muis buiten het venster: amber. */
+(() => {
+  const cover = document.querySelector('.cover');
+  if (!matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const set = c => { if (cover.style.background !== c) cover.style.background = c; };
+  addEventListener('pointermove', e => {
+    if (cover.getBoundingClientRect().bottom <= 0) return;
+    const x = e.clientX/innerWidth, y = e.clientY/innerHeight;
+    if (Math.hypot(x-.5, (y-.5)*innerHeight/innerWidth) < .16) return set('');
+    set(y < .5 ? (x < .5 ? 'var(--coral)' : 'var(--mint)') : (x < .5 ? 'var(--cobalt)' : 'var(--lime)'));
+  }, {passive:true});
+  document.addEventListener('pointerleave', () => set(''));
+})();
+</script>
+<script>
+/* scroll-pijltjes (v6 A, Roel 27.11): 1-2-3 hard aan, even blijven, hard uit; weg na 40 px scrollen.
+   Reduced motion: stil zichtbaar. Pauzeert als het tabblad verborgen is. */
+(() => {
+  const d = document.querySelector('.down'), as = [...d.querySelectorAll('.a')];
+  addEventListener('scroll', () => d.classList.toggle('weg', scrollY > 40), {passive:true});
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  d.classList.add('anim');
+  const wait = ms => new Promise(r => {
+    const go = () => document.hidden ? document.addEventListener('visibilitychange', go, {once:true}) : setTimeout(r, ms);
+    go();
+  });
+  const rnd = (a, b) => a + Math.random()*(b - a);
+  (async () => {
+    await wait(2200);                       // na de flitsopening
+    for (;;) {
+      for (const a of as) { a.classList.add('on'); await wait(140); }
+      await wait(rnd(700, 1100));
+      as.forEach(a => a.classList.remove('on'));
+      await wait(rnd(1200, 2600));
+    }
+  })();
+})();
+</script>
+<script>// Bewaar de leespositie ten opzichte van dezelfde alinea, foto of rij.
+function positie(selector){
+  const y=innerHeight*.38, items=Array.from(document.querySelectorAll(selector));
+  const rects=items.map(e=>e.getBoundingClientRect());
+  let index=-1, afstand=Infinity;
+  rects.forEach((r,i)=>{
+    const d=Math.max(0,r.top-y,y-r.bottom);
+    if(r.height && d<afstand){index=i;afstand=d}
+  });
+  const r=rects[index], pct=r?(y-r.top)/r.height:0, boven=scrollY===0,
+    onder=scrollY+innerHeight>=document.documentElement.scrollHeight-2;
+  return ()=>{
+    const n=document.querySelectorAll(selector)[index]?.getBoundingClientRect();
+    if(boven || onder)scrollTo(0,boven?0:document.documentElement.scrollHeight);
+    else if(n)scrollBy(0,n.top+n.height*pct-y);
+  }
+}
+function wisselTaal(wissel){
+  const taal=document.querySelector('.taal');
+  const links=[...taal.querySelectorAll('a')];
+  let teller=0;
+  async function ga(a,nieuw){
+    const id=++teller;
+    const url=new URL(a.href);
+    url.hash=location.hash;
+    try{
+      const toon=await wissel(a.hreflang,url.pathname);
+      if(id!==teller)return;
+      if(nieuw)history.pushState(null,'',url);
+      document.documentElement.lang=a.hreflang;
+      for(const link of links)link.removeAttribute('aria-current');
+      a.setAttribute('aria-current','page');
+      taal.setAttribute('aria-label',{nl:'Taal',en:'Language',fr:'Langue'}[a.hreflang]);
+      toon();
+    }catch{location.assign(url)}
+  }
+  taal.addEventListener('click',ev=>{
+    const a=ev.target.closest('a');
+    if(!a||ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey||ev.button!==0)return;
+    ev.preventDefault();
+    if(!a.hasAttribute('aria-current'))ga(a,true);
+    else teller++;
+  });
+  addEventListener('popstate',()=>{
+    const a=links.find(a=>a.pathname===location.pathname);
+    if(a&&!a.hasAttribute('aria-current'))ga(a,false);
+  });
+}
+(()=>{
+ const taal=document.querySelector('.taal');
+ function contrast(){
+   const box=taal.getBoundingClientRect();
+   const el=document.elementsFromPoint(box.left+box.width/2,box.top+9).find(n=>!taal.contains(n));
+   const foto=el?.closest('figure,.portrait');
+   const vlak=el?.closest('.split,.dark,.cover,.contact,.intro');
+   const kleur=vlak&&!vlak.matches('.intro')?getComputedStyle(vlak).backgroundColor:'var(--paper)';
+   taal.classList.toggle('wit',!!foto||!!vlak?.matches('.dark,.contact')||kleur==='rgb(49, 87, 219)');
+   taal.classList.toggle('foto',!!foto);
+   taal.classList.toggle('tekst',!foto&&!vlak?.matches('.cover'));
+   taal.style.setProperty('--vlak',kleur);
+ }
+ addEventListener('scroll',contrast,{passive:true});
+ addEventListener('pageshow', contrast);
+ addEventListener('resize',contrast);
+ addEventListener('pointermove',contrast,{passive:true});
+ document.addEventListener('pointerleave',contrast);
+ contrast();
+ const cache=new Map();
+ wisselTaal(async(lang,path)=>{
+   if(!cache.has(path)){
+     const res=await fetch(path);
+     if(!res.ok)throw Error();
+     const page=new DOMParser().parseFromString(await res.text(),'text/html');
+     if(page.documentElement.lang!==lang)throw Error();
+     cache.set(path,page);
+   }
+   const page=cache.get(path);
+   return ()=>{
+     const herstel=positie('.cover,.mission .l,.chapter,.index li,.field,.copy h3,.bio,.site,.works li,.contact');
+     document.querySelector('main').replaceWith(page.querySelector('main').cloneNode(true));
+     document.querySelector('.down').setAttribute('aria-label',page.querySelector('.down').getAttribute('aria-label'));
+     for(const sel of ['meta[name=description]','link[rel=canonical]','script[type="application/ld+json"]','meta[property="og:url"]','meta[property="og:title"]','meta[property="og:locale"]','meta[property="og:description"]','meta[property="og:image:alt"]'])
+       document.querySelector(sel).replaceWith(page.querySelector(sel).cloneNode(true));
+     herstel();contrast();
+   }
+ });
+})();
+</script></body>
+</html>

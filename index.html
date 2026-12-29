@@ -1,32 +1,31 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+
+<html lang="nl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>xlx.art</title>
-<meta name="description" content="xlx is an artist-run studio in Brussels for Roel Heremans, Stijn Demeulenaere and Nazanin Fakoor.">
-<link rel="canonical" href="https://xlx.art/">
-<meta name="theme-color" content="#ffba31">
-<link rel="icon" href="/favicon.ico" sizes="32x32">
-<link rel="icon" href="/icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://xlx.art/">
-<meta property="og:site_name" content="xlx">
-<meta property="og:title" content="xlx — artist-run studio, Brussels">
-<meta property="og:description" content="xlx is an artist-run studio in Brussels for Roel Heremans, Stijn Demeulenaere and Nazanin Fakoor.">
-<meta property="og:image" content="https://xlx.art/assets/og-image.jpg">
-<meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="xlx in a mosaic of coloured squares, above three works: Sounding Lines, The NeuroRight Arcades and Interplay">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="assets/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/instrument-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/fonts/fonts.css">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"xlx","url":"https://xlx.art/","logo":"https://xlx.art/assets/icon-512.png","description":"An artist-run studio in Brussels for three artists working with sound, light and interaction.","email":"studio@roelheremans.com","location":{"@type":"Place","address":{"@type":"PostalAddress","addressLocality":"Brussels","addressCountry":"BE"}},"member":[{"@type":"Person","name":"Roel Heremans","url":"https://www.roelheremans.com/"},{"@type":"Person","name":"Stijn Demeulenaere","url":"https://stijndemeulenaere.be/"},{"@type":"Person","name":"Nazanin Fakoor","url":"https://www.nazaninfakoor.com/"}]}
-</script>
+<meta content="xlx is een studio in Brussel, gerund door de kunstenaars Roel Heremans, Stijn Demeulenaere en Nazanin Fakoor." name="description"/>
+<link href="https://xlx.art/" rel="canonical"/>
+<meta content="#ffba31" name="theme-color"/>
+<link href="/favicon.ico" rel="icon" sizes="32x32"/>
+<link href="/icon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<meta content="website" property="og:type"/>
+<meta content="https://xlx.art/" property="og:url"/>
+<meta content="xlx" property="og:site_name"/>
+<meta content="xlx — kunstenaarsstudio in Brussel" property="og:title"/>
+<meta content="xlx is een studio in Brussel, gerund door de kunstenaars Roel Heremans, Stijn Demeulenaere en Nazanin Fakoor." property="og:description"/>
+<meta content="https://xlx.art/assets/og-image.jpg" property="og:image"/>
+<meta content="image/jpeg" property="og:image:type"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="xlx in een mozaïek van gekleurde vierkanten boven drie werken, Sounding Lines, The NeuroRight Arcades en Interplay" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link as="font" crossorigin="" href="/assets/fonts/bricolage-latin.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="/assets/fonts/instrument-latin.woff2" rel="preload" type="font/woff2"/>
+<link href="/assets/fonts/fonts.css" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "xlx", "url": "https://xlx.art/", "logo": "https://xlx.art/assets/icon-512.png", "description": "Een studio in Brussel van en voor drie kunstenaars die werken met geluid, licht en interactie.", "email": "studio@roelheremans.com", "location": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "Brussel", "addressCountry": "BE"}}, "member": [{"@type": "Person", "name": "Roel Heremans", "url": "https://www.roelheremans.com/"}, {"@type": "Person", "name": "Stijn Demeulenaere", "url": "https://stijndemeulenaere.be/"}, {"@type": "Person", "name": "Nazanin Fakoor", "url": "https://www.nazaninfakoor.com/"}]}</script>
 <style>
 /* xlx.art, 24–26.11.2026. Stijl: B³ Electric Editorial. */
 :root{
@@ -136,103 +135,117 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 .down.anim .a{visibility:hidden}
 .down.anim .a.on{visibility:visible}
 .down.weg{display:none}
+.taal{position:fixed;z-index:20;right:24px;top:24px;display:flex;align-items:center;font:400 14px/18px "Instrument Sans",sans-serif;color:var(--ink,#101014);white-space:nowrap;gap:0;letter-spacing:normal}
+.taal a{display:block;color:inherit;text-decoration:none;padding:11px 6px;margin:-11px 0;font:inherit;min-width:26px;text-align:center;outline-offset:0}
+.taal a:last-child{margin-right:-6px}
+.taal a[aria-current],.taal a:focus-visible{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+@media(hover:hover){.taal a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}}
+.taal a:focus-visible{outline:2px solid currentColor}
+.taal.wit{color:white}
+.taal.foto{text-shadow:0 0 2px #101014,0 0 5px #101014,0 0 8px #101014}
+.taal.tekst{text-shadow:0 0 2px var(--vlak),0 0 4px var(--vlak),0 0 6px var(--vlak)}
+@media(max-width:760px){.taal{right:16px;top:16px}}
+@media print{.taal{display:none}}
+
+    .intro .mission{overflow-wrap:break-word}
+    .mission .l{text-wrap:balance}
+    @media(min-width:761px){html:not([lang=en]) .mission{font-size:clamp(27px,3.14vw,56px)}}
+    @media(max-width:760px){.copy h3{font-size:min(10.3vw,78px)}.mission{font-size:clamp(21px,6.35vw,28px)}}
+
+    
+.copy p.bio+.bio{margin-top:-8px}
+.copy p.bio{max-width:60ch;text-wrap:pretty}
+.copy .field,.contact .side{text-wrap:balance}
+@media(min-width:761px){.portrait img{position:absolute;inset:0}}
 </style>
-</head>
-<body>
-
+<meta content="nl_BE" property="og:locale"/><link href="https://xlx.art/" hreflang="nl" rel="alternate"/><link href="https://xlx.art/en/" hreflang="en" rel="alternate"/><link href="https://xlx.art/fr/" hreflang="fr" rel="alternate"/><link href="https://xlx.art/" hreflang="x-default" rel="alternate"/></head>
+<body><div aria-label="Taal" class="taal" role="navigation"><a aria-current="page" aria-label="Nederlands" href="/" hreflang="nl" lang="nl">nl</a><span aria-hidden="true">/</span><a aria-label="English" href="/en/" hreflang="en" lang="en">eng</a><span aria-hidden="true">/</span><a aria-label="Français" href="/fr/" hreflang="fr" lang="fr">fr</a></div>
 <header class="cover">
-  <h1 class="mark" aria-label="xlx">
-    <span class="row" aria-hidden="true"><span class="pre"></span><span class="core">xl<span class="x3">x</span></span><span class="suf"></span></span>
-  </h1>
-  <a class="down" href="#intro" aria-label="Scroll to the introduction"><span class="a"><svg viewBox="0 0 16 8" aria-hidden="true"><path d="M1 1 8 7 15 1"/></svg></span><span class="a"><svg viewBox="0 0 16 8" aria-hidden="true"><path d="M1 1 8 7 15 1"/></svg></span><span class="a"><svg viewBox="0 0 16 8" aria-hidden="true"><path d="M1 1 8 7 15 1"/></svg></span></a>
+<h1 aria-label="xlx" class="mark">
+<span aria-hidden="true" class="row"><span class="pre"></span><span class="core">xl<span class="x3">x</span></span><span class="suf"></span></span>
+</h1>
+<a aria-label="Ga naar de inleiding" class="down" href="#intro"><span class="a"><svg aria-hidden="true" viewbox="0 0 16 8"><path d="M1 1 8 7 15 1"></path></svg></span><span class="a"><svg aria-hidden="true" viewbox="0 0 16 8"><path d="M1 1 8 7 15 1"></path></svg></span><span class="a"><svg aria-hidden="true" viewbox="0 0 16 8"><path d="M1 1 8 7 15 1"></path></svg></span></a>
 </header>
-
 <main>
-<section class="section intro" id="intro" aria-label="About xlx">
-  <p class="mission">
-    <span class="l"><span class="hl inv" style="--c:var(--ink)">xlx</span> makes <span class="hl" style="--c:var(--amber)">sensory spaces</span></span>
-    <span class="l">in which people briefly</span>
-    <span class="l ind"><span class="hl" style="--c:var(--mint)">look</span>, <span class="hl" style="--c:var(--violet)">listen</span> and <span class="hl" style="--c:var(--coral)">feel</span> differently,</span>
-    <span class="l">and shift how they relate</span>
-    <span class="l ind">to <span class="hl" style="--c:var(--lime)">each other</span>,</span>
-    <span class="l ind">to <span class="hl" style="--c:var(--mint)">the present</span>,</span>
-    <span class="l ind">and to <span class="hl inv" style="--c:var(--cobalt)">the world we want to inhabit in the near future</span>.</span>
-  </p>
+<section aria-label="Over xlx" class="section intro" id="intro">
+<p class="mission">
+<span class="l"><span class="hl inv" style="--c:var(--ink)">xlx</span> maakt <span class="hl" style="--c:var(--amber)">zintuiglijke ruimtes</span></span>
+<span class="l">waarin mensen even</span>
+<span class="l ind">anders <span class="hl" style="--c:var(--mint)">kijken</span>, <span class="hl" style="--c:var(--violet)">luisteren</span> en <span class="hl" style="--c:var(--coral)">voelen</span>,</span>
+<span class="l">en zich anders verhouden</span>
+<span class="l ind">tot <span class="hl" style="--c:var(--lime)">elkaar</span>,</span>
+<span class="l ind">tot <span class="hl" style="--c:var(--mint)">het heden</span></span>
+<span class="l ind">en tot <span class="hl inv" style="--c:var(--cobalt)">de wereld die we in de nabije toekomst willen bewonen</span>.</span>
+</p>
 </section>
-
-<section class="section dark" aria-labelledby="artists-h">
-  <h2 class="chapter" id="artists-h">Artists</h2>
-  <ul class="index">
-    <li><a href="#roel" style="--hov:var(--mint)">Roel Heremans</a></li>
-    <li><a href="#stijn" style="--hov:var(--violet)">Stijn Demeulenaere</a></li>
-    <li><a href="#nazanin" style="--hov:var(--coral)">Nazanin Fakoor</a></li>
-  </ul>
+<section aria-labelledby="artists-h" class="section dark">
+<h2 class="chapter" id="artists-h">Kunstenaars</h2>
+<ul class="index">
+<li><a href="#roel" style="--hov:var(--mint)">Roel Heremans</a></li>
+<li><a href="#stijn" style="--hov:var(--violet)">Stijn Demeulenaere</a></li>
+<li><a href="#nazanin" style="--hov:var(--coral)">Nazanin Fakoor</a></li>
+</ul>
 </section>
-
 <article class="split" id="roel" style="--field:var(--mint)">
-  <div class="portrait"><img src="assets/portrait_roel.jpg" alt="Portrait of Roel Heremans"><span class="credit">Photo: Caroline Lessire</span></div>
-  <div class="copy">
-    <p class="field">Sound, composed introspection, neurotechnology</p>
-    <h3>Roel Heremans</h3>
-    <p class="bio">Roel Heremans works with sound, composed introspection and neurotechnology, often through interactive systems shaped by video game culture. In his work, technology becomes a tool for introspection rather than distraction. <i>The NeuroRight Arcades</i> has been shown at Ars Electronica, Espacio Fundación Telefónica Madrid and Science Gallery Monterrey; his work was also presented at Sónar Barcelona, Art Dubai, M HKA and FIBER Festival.</p>
-    <a class="site" href="https://www.roelheremans.com/">roelheremans.com</a>
-    <ul class="works">
-      <li><a class="work" href="https://www.roelheremans.com/works/the-neuroright-arcades"><figure><div class="img"><img loading="lazy" src="assets/roel_neuroright_arcades.jpg" alt="Visitors at The NeuroRight Arcades"><span class="credit">Photo: Roel Heremans</span></div>
-        <figcaption><b>The NeuroRight Arcades</b>, 2022</figcaption></figure></a></li>
-      <li><a class="work" href="https://www.roelheremans.com/works/quartet-a"><figure><div class="img"><img loading="lazy" src="assets/roel_quartet_a.jpg" alt="Quartet A, visitors with headphones around a mirrored column"><span class="credit">Photo: Nick Chesnaye</span></div>
-        <figcaption><b>Quartet A</b>, 2019</figcaption></figure></a></li>
-      <li><a class="work" href="https://www.roelheremans.com/works/resonance-of-renewal"><figure><div class="img"><img loading="lazy" src="assets/roel_resonance_of_renewal.jpg" alt="Resonance of Renewal, light sculpture at Institut Jules Bordet"><span class="credit">Photo: Arthur Los</span></div>
-        <figcaption><b>Resonance of Renewal</b>, 2024</figcaption></figure></a></li>
-    </ul>
-  </div>
+<div class="portrait"><img alt="Portret van Roel Heremans" src="/assets/portrait_roel.jpg"/><span class="credit">Foto: Caroline Lessire</span></div>
+<div class="copy">
+<p class="field">Geluid, gecomponeerde introspectie, neurotechnologie</p>
+<h3>Roel Heremans</h3>
+<p class="bio">Roel Heremans werkt met geluid, gecomponeerde introspectie en neurotechnologie. Vaak ontwikkelt hij daarvoor interactieve systemen die hun oorsprong vinden in de videogamecultuur. Technologie, die ons zo vaak afleidt, laat ons in zijn werk naar binnen kijken.</p><p class="bio"><i>The NeuroRight Arcades</i> was te zien op Ars Electronica, in Espacio Fundación Telefónica in Madrid en in Science Gallery Monterrey. Hij toonde zijn werk ook op Sónar in Barcelona, op Art Dubai, in het M HKA en op het FIBER Festival.</p>
+<a class="site" href="https://www.roelheremans.com/">roelheremans.com</a>
+<ul class="works">
+<li><a class="work" href="https://www.roelheremans.com/works/the-neuroright-arcades"><figure><div class="img"><img alt="Bezoekers bij The NeuroRight Arcades" loading="lazy" src="/assets/roel_neuroright_arcades.jpg"/><span class="credit">Foto: Roel Heremans</span></div>
+<figcaption><b>The NeuroRight Arcades</b>, 2022</figcaption></figure></a></li>
+<li><a class="work" href="https://www.roelheremans.com/works/quartet-a"><figure><div class="img"><img alt="Quartet A, bezoekers met hoofdtelefoons rond een spiegelende zuil" loading="lazy" src="/assets/roel_quartet_a.jpg"/><span class="credit">Foto: Nick Chesnaye</span></div>
+<figcaption><b>Quartet A</b>, 2019</figcaption></figure></a></li>
+<li><a class="work" href="https://www.roelheremans.com/works/resonance-of-renewal"><figure><div class="img"><img alt="Resonance of Renewal, lichtsculptuur in het Jules Bordet Instituut" loading="lazy" src="/assets/roel_resonance_of_renewal.jpg"/><span class="credit">Foto: Arthur Los</span></div>
+<figcaption><b>Resonance of Renewal</b>, 2024</figcaption></figure></a></li>
+</ul>
+</div>
 </article>
-
 <article class="split rev" id="stijn" style="--field:var(--violet)">
-  <div class="portrait"><img src="assets/portrait_stijn.jpg" alt="Portrait of Stijn Demeulenaere"><span class="credit">Photo: Tristan Visser</span></div>
-  <div class="copy">
-    <p class="field">Sound art, field recording, spatial and underwater sound</p>
-    <h3>Stijn Demeulenaere</h3>
-    <p class="bio">Stijn Demeulenaere listens to seabeds, wetlands and coastlines to make the questions of our time audible. He works with field recording, spatial sound, histories and scientific insights to create installations, films, compositions and live performances. <i>Sounding Lines</i> was presented at Ars Electronica and ArtScience Museum Singapore. <i>Zijlijn / Linea Lateralis</i> won an honorary mention at the Sound Of The Year awards. <i>Murmur</i>, made with filmmaker Jan Locus, won the Grand Prix at Split Videoart Festival. His work was also presented at Concertgebouw Brugge, Casino Luxembourg, LOOP Barcelona, and FIBER festival.</p>
-    <a class="site" href="https://stijndemeulenaere.be/">stijndemeulenaere.be</a>
-    <ul class="works">
-      <li><a class="work" href="https://stijndemeulenaere.be/soundinglines.html"><figure><div class="img"><img loading="lazy" src="assets/stijn_sounding_lines.jpg" alt="Sounding Lines, wading performance with headphones in the sea"><span class="credit">Photo: Inge Baes</span></div>
-        <figcaption><b>Sounding Lines</b>, Theater aan Zee, 2026</figcaption></figure></a></li>
-      <li><a class="work" href="https://stijndemeulenaere.be/zijlijn.html"><figure><div class="img"><img loading="lazy" src="assets/stijn_zijlijn.jpg" alt="Zijlijn, a visitor looking at a lit glass tube with bubbles"><span class="credit">Photo: Aleksandar Topalovic</span></div>
-        <figcaption><b>Zijlijn / Linea Lateralis</b>, Heard by the Deep, 2023</figcaption></figure></a></li>
-      <li><a class="work" href="https://stijndemeulenaere.be/nigthtu.html"><figure><div class="img"><img loading="lazy" src="assets/stijn_nothings_going_to_happen.jpg" alt="Nothing's going to happen to us, projection in a bunker"><span class="credit">Photo: Stijn Demeulenaere</span></div>
-        <figcaption><b>Nothing's going to happen to us…</b>, 2014</figcaption></figure></a></li>
-    </ul>
-  </div>
+<div class="portrait"><img alt="Portret van Stijn Demeulenaere" src="/assets/portrait_stijn.jpg"/><span class="credit">Foto: Tristan Visser</span></div>
+<div class="copy">
+<p class="field">Geluidskunst, veldopnames, ruimtelijk geluid en onderwatergeluid</p>
+<h3>Stijn Demeulenaere</h3>
+<p class="bio">Stijn Demeulenaere luistert naar de zeebodem, moerassen en kustlijnen om de vragen van onze tijd hoorbaar te maken. Met veldopnames, ruimtelijk geluid, verhalen uit het verleden en wetenschappelijke inzichten maakt hij installaties, films, composities en liveperformances.</p><p class="bio"><i>Sounding Lines</i> was te zien op Ars Electronica en in het ArtScience Museum in Singapore. <i>Zijlijn / Linea Lateralis</i> kreeg een eervolle vermelding bij de Sound of the Year Awards. <i>Murmur</i>, dat hij samen met filmmaker Jan Locus maakte, won de Grand Prix van het Split Videoart Festival. Hij presenteerde zijn werk ook in Concertgebouw Brugge, Casino Luxembourg en op LOOP Barcelona en het FIBER Festival.</p>
+<a class="site" href="https://stijndemeulenaere.be/">stijndemeulenaere.be</a>
+<ul class="works">
+<li><a class="work" href="https://stijndemeulenaere.be/soundinglines.html"><figure><div class="img"><img alt="Sounding Lines, deelnemers met hoofdtelefoons waden door de zee" loading="lazy" src="/assets/stijn_sounding_lines.jpg"/><span class="credit">Foto: Inge Baes</span></div>
+<figcaption><b>Sounding Lines</b>, Theater aan Zee, 2026</figcaption></figure></a></li>
+<li><a class="work" href="https://stijndemeulenaere.be/zijlijn.html"><figure><div class="img"><img alt="Zijlijn, een bezoeker kijkt naar een verlichte glazen buis met luchtbellen" loading="lazy" src="/assets/stijn_zijlijn.jpg"/><span class="credit">Foto: Aleksandar Topalovic</span></div>
+<figcaption><b>Zijlijn / Linea Lateralis</b>, Heard by the Deep, 2023</figcaption></figure></a></li>
+<li><a class="work" href="https://stijndemeulenaere.be/nigthtu.html"><figure><div class="img"><img alt="Nothing's going to happen to us, projectie in een bunker" loading="lazy" src="/assets/stijn_nothings_going_to_happen.jpg"/><span class="credit">Foto: Stijn Demeulenaere</span></div>
+<figcaption><b>Nothing's going to happen to us…</b>, 2014</figcaption></figure></a></li>
+</ul>
+</div>
 </article>
-
 <article class="split" id="nazanin" style="--field:var(--coral)">
-  <div class="portrait"><img src="assets/portrait_nazanin.jpg" alt="Portrait of Nazanin Fakoor"><span class="credit">Photo: Moulay Guissé</span></div>
-  <div class="copy">
-    <p class="field">Immersive light and sound installations, music theatre</p>
-    <h3>Nazanin Fakoor</h3>
-    <p class="bio">Nazanin Fakoor creates immersive light and sound installations and music theatre. Light is the central material in her practice, through which she explores perception, spatial experience and collective participation.</p>
-    <p class="bio">Her work <i>Rainbow</i>, inspired by Attar's <i>The Conference of the Birds</i>, has been presented at KMSKA, KIKK and Z33, and was adapted in collaboration with Brussels Philharmonic for Scriabin's <i>Poème du Feu</i>. Both <i>Rainbow</i> and her installation <i>Light Drawing</i> are part of the Flemish Community Collection at M HKA.</p>
-    <a class="site" href="https://www.nazaninfakoor.com/">nazaninfakoor.com</a>
-    <ul class="works">
-      <li><a class="work" href="https://www.nazaninfakoor.com/rainbow"><figure><div class="img"><img loading="lazy" src="assets/nazanin_rainbow.jpg" alt="Rainbow, visitors in silhouette before coloured light reflections"><span class="credit">Photo: Moulay Guissé</span></div>
-        <figcaption><b>Rainbow</b>, 2019</figcaption></figure></a></li>
-      <li><a class="work" href="https://www.nazaninfakoor.com/interplay"><figure><div class="img"><img loading="lazy" src="assets/nazanin_interplay.jpg" alt="Interplay, coloured paper shapes, light and shadow"><span class="credit">Photo: Jente Waerzeggers</span></div>
-        <figcaption><b>Interplay</b>, 2026</figcaption></figure></a></li>
-      <li><a class="work" href="https://www.nazaninfakoor.com/light-drawing"><figure><div class="img"><img loading="lazy" src="assets/nazanin_light_drawing.jpg" alt="Light Drawing, white lines of reflected light in a dark room"><span class="credit">Photo: Paul McGee</span></div>
-        <figcaption><b>Light Drawing</b>, 2016</figcaption></figure></a></li>
-    </ul>
-  </div>
+<div class="portrait"><img alt="Portret van Nazanin Fakoor" src="/assets/portrait_nazanin.jpg"/><span class="credit">Foto: Moulay Guissé</span></div>
+<div class="copy">
+<p class="field">Immersieve licht- en geluidsinstallaties, muziektheater</p>
+<h3>Nazanin Fakoor</h3>
+<p class="bio">Nazanin Fakoor maakt immersieve licht- en geluidsinstallaties en muziektheater. Licht is haar belangrijkste materiaal. Daarmee onderzoekt ze hoe we waarnemen, hoe we ruimte ervaren en hoe we samen deel uitmaken van een werk.</p>
+<p class="bio">Haar werk <i>Rainbow</i>, geïnspireerd op <i>De vogelconferentie</i> van Attar, was te zien in het KMSKA, op KIKK en in Z33. Samen met Brussels Philharmonic bewerkte ze het voor Skrjabins <i>Poème du Feu</i>. <i>Rainbow</i> en haar installatie <i>Light Drawing</i> maken deel uit van de Collectie Vlaamse Gemeenschap bij het M HKA.</p>
+<a class="site" href="https://www.nazaninfakoor.com/">nazaninfakoor.com</a>
+<ul class="works">
+<li><a class="work" href="https://www.nazaninfakoor.com/rainbow"><figure><div class="img"><img alt="Rainbow, silhouetten van bezoekers voor kleurrijke lichtreflecties" loading="lazy" src="/assets/nazanin_rainbow.jpg"/><span class="credit">Foto: Moulay Guissé</span></div>
+<figcaption><b>Rainbow</b>, 2019</figcaption></figure></a></li>
+<li><a class="work" href="https://www.nazaninfakoor.com/interplay"><figure><div class="img"><img alt="Interplay, gekleurde papieren vormen, licht en schaduw" loading="lazy" src="/assets/nazanin_interplay.jpg"/><span class="credit">Foto: Jente Waerzeggers</span></div>
+<figcaption><b>Interplay</b>, 2026</figcaption></figure></a></li>
+<li><a class="work" href="https://www.nazaninfakoor.com/light-drawing"><figure><div class="img"><img alt="Light Drawing, witte lijnen van weerkaatst licht in een donkere ruimte" loading="lazy" src="/assets/nazanin_light_drawing.jpg"/><span class="credit">Foto: Paul McGee</span></div>
+<figcaption><b>Light Drawing</b>, 2017</figcaption></figure></a></li>
+</ul>
+</div>
 </article>
-
-<section class="section contact" aria-label="Contact">
-  <div class="contact-inner">
-    <p class="side">An artist-run studio in Brussels for three artists working with sound, light and interaction.</p>
-    <a class="button" href="mailto:studio@roelheremans.com">Contact</a>
-    <a class="doclink" href="documentatie/">Documentation</a>
-  </div>
+<section aria-label="Contact" class="section contact">
+<div class="contact-inner">
+<p class="side">Een studio in Brussel van en voor drie kunstenaars die werken met geluid, licht en interactie.</p>
+<a class="button" href="mailto:studio@roelheremans.com">Contact</a>
+<a class="doclink" href="/documentatie/">Documentatie</a>
+</div>
 </section>
 </main>
-
 <script>
 /* v4: xlx vast; witte voor- en achtervoegsels komen onregelmatig: flits, stotter, blijven.
    bxlx -> bxl -> bxlx blijft ongewijzigd. Hard aan/uit, geen overgangen. */
@@ -343,5 +356,92 @@ img{display:block;width:100%;height:100%;object-fit:cover}
   })();
 })();
 </script>
-</body>
+<script>// Bewaar de leespositie ten opzichte van dezelfde alinea, foto of rij.
+function positie(selector){
+  const y=innerHeight*.38, items=Array.from(document.querySelectorAll(selector));
+  const rects=items.map(e=>e.getBoundingClientRect());
+  let index=-1, afstand=Infinity;
+  rects.forEach((r,i)=>{
+    const d=Math.max(0,r.top-y,y-r.bottom);
+    if(r.height && d<afstand){index=i;afstand=d}
+  });
+  const r=rects[index], pct=r?(y-r.top)/r.height:0, boven=scrollY===0,
+    onder=scrollY+innerHeight>=document.documentElement.scrollHeight-2;
+  return ()=>{
+    const n=document.querySelectorAll(selector)[index]?.getBoundingClientRect();
+    if(boven || onder)scrollTo(0,boven?0:document.documentElement.scrollHeight);
+    else if(n)scrollBy(0,n.top+n.height*pct-y);
+  }
+}
+function wisselTaal(wissel){
+  const taal=document.querySelector('.taal');
+  const links=[...taal.querySelectorAll('a')];
+  let teller=0;
+  async function ga(a,nieuw){
+    const id=++teller;
+    const url=new URL(a.href);
+    url.hash=location.hash;
+    try{
+      const toon=await wissel(a.hreflang,url.pathname);
+      if(id!==teller)return;
+      if(nieuw)history.pushState(null,'',url);
+      document.documentElement.lang=a.hreflang;
+      for(const link of links)link.removeAttribute('aria-current');
+      a.setAttribute('aria-current','page');
+      taal.setAttribute('aria-label',{nl:'Taal',en:'Language',fr:'Langue'}[a.hreflang]);
+      toon();
+    }catch{location.assign(url)}
+  }
+  taal.addEventListener('click',ev=>{
+    const a=ev.target.closest('a');
+    if(!a||ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey||ev.button!==0)return;
+    ev.preventDefault();
+    if(!a.hasAttribute('aria-current'))ga(a,true);
+    else teller++;
+  });
+  addEventListener('popstate',()=>{
+    const a=links.find(a=>a.pathname===location.pathname);
+    if(a&&!a.hasAttribute('aria-current'))ga(a,false);
+  });
+}
+(()=>{
+ const taal=document.querySelector('.taal');
+ function contrast(){
+   const box=taal.getBoundingClientRect();
+   const el=document.elementsFromPoint(box.left+box.width/2,box.top+9).find(n=>!taal.contains(n));
+   const foto=el?.closest('figure,.portrait');
+   const vlak=el?.closest('.split,.dark,.cover,.contact,.intro');
+   const kleur=vlak&&!vlak.matches('.intro')?getComputedStyle(vlak).backgroundColor:'var(--paper)';
+   taal.classList.toggle('wit',!!foto||!!vlak?.matches('.dark,.contact')||kleur==='rgb(49, 87, 219)');
+   taal.classList.toggle('foto',!!foto);
+   taal.classList.toggle('tekst',!foto&&!vlak?.matches('.cover'));
+   taal.style.setProperty('--vlak',kleur);
+ }
+ addEventListener('scroll',contrast,{passive:true});
+ addEventListener('pageshow', contrast);
+ addEventListener('resize',contrast);
+ addEventListener('pointermove',contrast,{passive:true});
+ document.addEventListener('pointerleave',contrast);
+ contrast();
+ const cache=new Map();
+ wisselTaal(async(lang,path)=>{
+   if(!cache.has(path)){
+     const res=await fetch(path);
+     if(!res.ok)throw Error();
+     const page=new DOMParser().parseFromString(await res.text(),'text/html');
+     if(page.documentElement.lang!==lang)throw Error();
+     cache.set(path,page);
+   }
+   const page=cache.get(path);
+   return ()=>{
+     const herstel=positie('.cover,.mission .l,.chapter,.index li,.field,.copy h3,.bio,.site,.works li,.contact');
+     document.querySelector('main').replaceWith(page.querySelector('main').cloneNode(true));
+     document.querySelector('.down').setAttribute('aria-label',page.querySelector('.down').getAttribute('aria-label'));
+     for(const sel of ['meta[name=description]','link[rel=canonical]','script[type="application/ld+json"]','meta[property="og:url"]','meta[property="og:title"]','meta[property="og:locale"]','meta[property="og:description"]','meta[property="og:image:alt"]'])
+       document.querySelector(sel).replaceWith(page.querySelector(sel).cloneNode(true));
+     herstel();contrast();
+   }
+ });
+})();
+</script></body>
 </html>

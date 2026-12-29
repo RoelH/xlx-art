@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>xlx · Documentation 2028–2032</title>
+<meta content="noindex,nofollow" name="robots"/><meta content="no-referrer" name="referrer"/>
+<meta content="#ffba31" name="theme-color"/><link href="/icon.svg" rel="icon"/>
+<link href="/assets/fonts/fonts.css" rel="stylesheet"/><style>:root{--ink:#101014;--paper:#f5f4f0;--amber:#ffba31;--mint:#89dcca;--violet:#a58bed;--coral:#f07362;--grey:#d2d2d2;--sky:#96b5ff;--blue:#3157db;--kop:"Bricolage Grotesque",sans-serif;--tekst:"Instrument Sans",sans-serif;--lijn:2px solid var(--ink);--rand:clamp(20px,5vw,100px);--hoogte:64px}
+*{box-sizing:border-box}
+html{scroll-padding-top:var(--hoogte);-webkit-text-size-adjust:100%}
+body,h1,h2,h3,p,dl,dd,figure{margin:0}
+body{background:var(--paper);color:var(--ink);font:400 clamp(17px,1.26vw,20px)/1.52 var(--tekst)}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1.5px}
+a:hover{text-decoration-thickness:3px}
+a:focus-visible,summary:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+[tabindex="-1"]:focus{outline:none}
+::selection{background:var(--blue);color:white}
+.breed{max-width:1640px;padding-inline:var(--rand);margin-inline:auto}
+h1,h2,h3,.merk{font:500 1em/1 var(--kop);letter-spacing:-.04em;text-wrap:balance}
+h1{font-size:clamp(54px,9vw,146px);line-height:.96}
+h2{font-size:clamp(44px,5.4vw,86px);line-height:.98}
+h3{font-size:clamp(29px,2.7vw,46px);line-height:1.06;letter-spacing:-.025em}
+p+p{margin-top:.85em}
+.merk{font:300 44px/.9 var(--kop);letter-spacing:-.035em;text-decoration:none}
+#toegang{display:grid;grid-template-columns:minmax(0,1fr);place-items:center;min-height:100vh;min-height:100svh;background:var(--amber);padding:24px}
+form{width:min(460px,100%);min-width:0}
+.mark{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:baseline;white-space:pre;user-select:none;font:300 min(68px,11vw)/1 var(--kop);letter-spacing:-.02em;margin-bottom:24px}
+.mark .pre,.mark .suf{display:flex;align-items:baseline;min-width:0;color:white}
+.mark .pre{justify-content:flex-end}
+.mark.gone .x3{visibility:hidden}
+form h1,form>p{text-align:center}
+form h1{font-size:clamp(35px,10.6vw,65px);margin-bottom:14px}
+form p{font-size:18px;line-height:1.4}
+label{display:block;font:600 15px var(--tekst);margin:34px 0 8px}
+.invoer{display:flex;border:var(--lijn);background:var(--ink)}
+.invoer:focus-within{outline:2px solid var(--ink);outline-offset:4px}
+.invoer button:focus-visible{outline:2px solid white;outline-offset:-6px}
+.invoer input:focus{outline:none}
+input,button{font:500 18px var(--tekst);appearance:none;border:0;border-radius:0;padding:14px;background:white;color:var(--ink)}
+input{min-width:0;flex:1}
+button{color:white;background:var(--ink);padding-inline:26px;cursor:pointer}
+button:hover{background:var(--blue)}
+#fout{min-height:3em;font-size:15px;margin-top:12px}
+header{background:var(--ink);color:white;position:sticky;top:0;z-index:5}
+nav,footer .breed{display:flex;align-items:center;gap:clamp(14px,3vw,54px);height:var(--hoogte);font:500 16px var(--tekst)}
+nav a{text-decoration:none;padding-block:12px}
+nav a[href="#roel"]{color:var(--sky)}
+nav a[href="#stijn"]{color:var(--violet)}
+nav a[href="#nazanin"]{color:var(--coral)}
+nav a[href="#elise"]{color:var(--grey)}
+nav a[href="#pers"]{color:var(--mint)}
+nav a[aria-current],nav a:hover:not(.merk){text-decoration:underline;text-underline-offset:.36em;text-decoration-thickness:2px}
+footer a:hover{color:var(--amber)}
+nav .merk{margin-right:auto}
+.kop{padding-block:clamp(34px,4.4vw,75px);display:flex;align-items:end;justify-content:space-between;gap:26px;background:var(--amber)}
+.cover{background:var(--amber)}
+.kop p{font-size:clamp(15px,1.2vw,20px);line-height:1.35;font-weight:500;margin-bottom:.3em}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:var(--lijn);gap:2px;background:var(--ink)}
+.strip a{display:block;background:var(--kleur);text-decoration:none}
+.strip a:focus-visible{outline:4px solid white;outline-offset:-6px}
+figure{position:relative;overflow:hidden;background:var(--ink)}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.strip figure{aspect-ratio:1.53}
+.strip span{display:flex;justify-content:space-between;align-items:center;gap:8px;font:500 clamp(20px,2.1vw,42px)/1.1 var(--kop);letter-spacing:-.025em;padding:1.5vw 2vw;border-top:var(--lijn)}
+.strip span i{font-style:normal}.strip b{font:400 1em var(--tekst)}
+@media(hover:hover){.strip a:hover .naam{text-decoration:underline;text-underline-offset:.14em}.strip a:hover b{transform:translateY(3px)}}
+.strip a[href="#roel"],#roel .identiteit,#roel .werk h3 span{color:white}
+#roel .cv,#roel .traject{border-color:currentColor}
+.studio,.traject,.gast,.four .breed,.bio,.reactie,.werk:first-child{display:grid;grid-template-columns:1.14fr 1fr;gap:clamp(28px,6vw,95px);align-items:start}
+.studio{padding-block:clamp(38px,4.5vw,80px);background:var(--paper);max-width:none;padding-inline:max(var(--rand),calc((100vw - 1640px)/2 + var(--rand)))}
+.studio>p{font:400 clamp(22px,2.12vw,34px)/1.23 var(--kop);letter-spacing:-.016em}
+details{border-block:var(--lijn);min-width:0}
+summary{display:flex;gap:.45em;align-items:center;cursor:pointer;list-style:none;padding:17px 0;font:500 clamp(19px,1.55vw,26px)/1.15 var(--kop)}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font:400 28px/.7 var(--tekst);margin-left:auto}
+details[open] summary:after{content:"−"}
+details[open]{padding-bottom:22px}
+.studio details p,dl,.links,.jaar{font-size:clamp(15px,1.12vw,18px)}
+.identiteit,#elise{background:var(--kleur);border-block:var(--lijn)}
+.bio,.gast{grid-template-columns:1fr 2fr;padding-block:clamp(46px,5.3vw,84px);align-items:center}
+.bio:has(details[open]),.gast:has(details[open]){align-items:start}
+.bio h2,.gast h2{margin-bottom:22px}
+.bio p,.gast p,.werk p{max-width:63ch}
+.bio p{font-size:clamp(18px,1.55vw,24px);line-height:1.44}
+.portret{aspect-ratio:1/1.1;border:var(--lijn)}
+.portret img{filter:grayscale(100%);object-position:50% 35%}
+figcaption{position:absolute;bottom:0;left:0;padding:5px 9px;color:white;background:var(--ink);font-size:12px;line-height:1.2}
+.links{display:flex;gap:9px 22px;flex-wrap:wrap;font-weight:600;margin-top:18px}
+.links a:hover,.traject a:hover,.studio p a:hover{color:white;background:var(--ink)}
+.cv{margin-top:24px}
+.cv span{font:400 15px var(--tekst)}
+dl>div{display:grid;grid-template-columns:5.7em 1fr;border-top:1px solid;gap:12px;padding-block:11px}
+dt,.jaar{font-weight:600}
+.traject{padding-block:clamp(35px,3.8vw,60px);border-top:var(--lijn)}
+.traject dl>div:first-child{padding-top:0;border-top:none}
+.traject h3{margin:10px 0 18px;max-width:26ch}
+.werken{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(42px,5vw,90px) clamp(28px,4vw,64px);padding-block:clamp(45px,5vw,85px)}
+.werk:first-child{grid-column:1/-1;align-items:center;grid-template-columns:1.35fr 1fr;gap:clamp(30px,4vw,64px);border-bottom:var(--lijn);padding-bottom:clamp(42px,5vw,90px)}
+.werk:first-child h3{font-size:clamp(36px,4vw,64px)}
+.werk figure{aspect-ratio:1.5;border:var(--lijn)}
+.werk:not(:first-child) figure{margin-bottom:24px}
+.werk h3{margin-bottom:14px}
+.werk h3 span{display:inline-block;font:600 15px var(--tekst);background:var(--kleur);letter-spacing:0;padding:3px 7px;vertical-align:middle}
+.productie,.kijk{font-size:clamp(14px,1vw,16px);line-height:1.43}
+.productie{color:#48484e}
+.kijk{margin-top:12px}
+code{font:600 1em var(--tekst);user-select:all}
+.four{background:var(--ink);color:white}
+.four .breed{padding-block:clamp(46px,6vw,104px);border-top:8px solid var(--coral)}
+.four h3{font-size:clamp(44px,5.6vw,92px);margin-top:20px;line-height:.98}
+.four i{display:block;font-style:normal;color:var(--coral);font-size:.64em;line-height:1.07;margin-top:12px}
+#elise{--kleur:var(--grey)}
+.gast{row-gap:clamp(26px,3.8vw,60px)}
+.gast figure{border:var(--lijn)}
+.gastportret{aspect-ratio:813/851}
+.veldopname{grid-column:1/-1;aspect-ratio:2.45}
+.cv .links{margin-top:12px}
+.cv .links a{padding-block:5px}
+.cv .links b{display:inline-block;margin-left:.2em}
+.traject p+p{margin-top:.8em}
+.gast h2{margin-top:12px}
+.perskop{background:var(--mint);border-bottom:var(--lijn);padding-block:clamp(30px,3.8vw,60px)}
+.reactie{padding-block:clamp(24px,2.4vw,36px);grid-template-columns:1fr 1.55fr;align-items:start}
+.reactie+.reactie{border-top:var(--lijn)}
+.reactie h3{font-size:clamp(22px,1.8vw,30px);margin-bottom:10px}
+.reactie span{display:block;font-size:clamp(15px,1.1vw,18px);line-height:1.45}
+.reactie span+span{margin-top:5px}
+.reactie p{font:400 clamp(21px,1.8vw,30px)/1.28 var(--kop);letter-spacing:-.014em;text-wrap:pretty}
+footer{background:var(--blue);color:white}
+footer .breed{justify-content:space-between;height:100px}
+@media(max-width:950px){
+ .kop{align-items:start;flex-direction:column;gap:14px}
+ .kop p{margin:0}
+ .bio{grid-template-columns:1fr 1.65fr}
+ .bio h2{font-size:5.1vw}
+ .werk:first-child,.traject,.gast,.studio{grid-template-columns:1fr 1fr;align-items:start;gap:28px}
+ .werk h3,.werk:first-child h3{font-size:30px}
+ .strip span{font-size:2.55vw}
+ .traject dl>div{grid-template-columns:1fr;gap:2px}
+}
+@media(max-width:720px){
+ :root{--hoogte:54px}
+ nav{justify-content:space-between;gap:6px;font-size:14px}
+ nav .merk{margin-right:0;font-size:33px}
+ h1{font-size:12.9vw}
+ .kop{padding-block:28px}
+ .strip figure{aspect-ratio:.86}
+ .strip span{align-items:start;min-height:4.25em;font-size:clamp(13px,3.6vw,22px);padding:11px 6px;overflow-wrap:anywhere;line-height:1.12}
+ .strip b{display:none}.strip span{display:block;padding-inline:9px}.strip span i{display:block;font-style:normal}
+ .studio,.traject,.gast,.bio,.reactie,.four .breed,.werk:first-child,.werken{grid-template-columns:1fr}
+ .studio,.traject,.gast,.bio,.four .breed{gap:26px}
+ .bio h2,.gast h2{font-size:clamp(36px,10.4vw,62px)}
+ .bio,.gast{align-items:start}
+ .portret,.gastportret{width:63%;max-width:300px;aspect-ratio:1.03}
+ .veldopname{aspect-ratio:1600/1066}
+ .traject dl>div{grid-template-columns:5em 1fr;gap:10px}
+ .werk:first-child{gap:20px}
+ .werk:not(:first-child) figure{margin-bottom:20px}
+ .reactie{gap:12px}
+
+ dl>div{grid-template-columns:5em 1fr;gap:8px}
+ .links{gap:10px 16px}
+}
+@media(max-width:375px){nav{font-size:13px}.breed{padding-inline:15px}.strip span{font-size:3.48vw;padding-inline:6px}.werk h3,.werk:first-child h3{font-size:27px}}
+@media print{header,#toegang button,footer{display:none}figure,.werk,.reactie,dl>div{break-inside:avoid}*{print-color-adjust:exact}.strip{display:none}.werken{display:block}.werk{margin-bottom:25px}.werk figure{max-width:60%}}
+
+.naam{font-weight:inherit}
+.taal{position:fixed;z-index:20;right:24px;top:24px;display:flex;align-items:center;font:400 14px/18px "Instrument Sans",sans-serif;color:var(--ink,#101014);white-space:nowrap;gap:0;letter-spacing:normal}
+.taal a{display:block;color:inherit;text-decoration:none;padding:11px 6px;margin:-11px 0;font:inherit;min-width:26px;text-align:center;outline-offset:0}
+.taal a:last-child{margin-right:-6px}
+.taal a[aria-current],.taal a:focus-visible{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+@media(hover:hover){.taal a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}}
+.taal a:focus-visible{outline:2px solid currentColor}
+.taal.wit{color:white}
+.taal.foto{text-shadow:0 0 2px #101014,0 0 5px #101014,0 0 8px #101014}
+.taal.tekst{text-shadow:0 0 2px var(--vlak),0 0 4px var(--vlak),0 0 6px var(--vlak)}
+@media(max-width:760px){.taal{right:16px;top:16px}}
+@media print{.taal{display:none}}
+header nav.breed{padding-right:clamp(154px,12vw,200px)}
+#toegang{padding-block:62px 24px}
+.kop h1{font-size:min(8.7vw,138px)}
+:lang(fr) .kop p{max-width:23em}
+.traject dl,.cv dl,.links,.werk,.reactie,.bio,.gast{overflow-wrap:anywhere}
+.cv summary{flex-wrap:wrap}
+.cv summary:after{flex-shrink:0}
+.cv summary{font-size:clamp(17px,1.55vw,26px)}
+@media(max-width:950px){.kop h1{font-size:11.2vw}}
+@media(max-width:760px){
+ :root{--hoogte:90px}
+ header nav.breed{height:var(--hoogte);padding:43px 16px 0;gap:6px;justify-content:space-between;font-size:clamp(13px,3.8vw,16px)}
+ header nav.breed .merk{position:absolute;top:10px;left:16px;font-size:33px;padding:0}
+ .kop h1{font-size:11.3vw}
+ .cv span{font-size:14px}
+ .bio h2,.gast h2{font-size:min(10vw,62px)}
+ .strip span{font-size:3.34vw;padding-inline:5px}
+ .werk:first-child h3,.werk h3{font-size:clamp(23px,7vw,30px)}
+ .invoer button{padding-inline:18px}
+}
+@media(min-width:761px){header nav.breed{height:66px}:root{--hoogte:66px}}
+@media(max-width:360px){dl>div,.traject dl>div{grid-template-columns:1fr;gap:2px}}
+
+p,dd{text-wrap:pretty} @media(max-width:480px){dl>div,.traject dl>div{grid-template-columns:1fr;gap:2px}}</style></head>
+<body><div aria-label="Language" class="taal" role="navigation"><a aria-label="Nederlands" href="/documentatie/" hreflang="nl" lang="nl">nl</a><span aria-hidden="true">/</span><a aria-current="page" aria-label="English" href="/en/documentation/" hreflang="en" lang="en">eng</a><span aria-hidden="true">/</span><a aria-label="Français" href="/fr/documentation/" hreflang="fr" lang="fr">fr</a></div><main id="toegang">
+<form autocomplete="off"><div aria-label="xlx" class="mark" role="img">
+<span aria-hidden="true" class="pre"></span><span aria-hidden="true" class="core">xl<span class="x3">x</span></span><span aria-hidden="true" class="suf"></span>
+</div><h1>Documentation</h1>
+<p>For the assessment committee<br/>Operating grant 2028–2032</p>
+<label for="pw">Password</label><div class="invoer"><input aria-describedby="fout" autocomplete="off" autofocus="" id="pw" required="" type="password"/><button>Open</button></div>
+<p id="fout" role="alert"></p></form></main>
+<script>// Bewaar de leespositie ten opzichte van dezelfde alinea, foto of rij.
+function positie(selector){
+  const y=innerHeight*.38, items=Array.from(document.querySelectorAll(selector));
+  const rects=items.map(e=>e.getBoundingClientRect());
+  let index=-1, afstand=Infinity;
+  rects.forEach((r,i)=>{
+    const d=Math.max(0,r.top-y,y-r.bottom);
+    if(r.height && d<afstand){index=i;afstand=d}
+  });
+  const r=rects[index], pct=r?(y-r.top)/r.height:0, boven=scrollY===0,
+    onder=scrollY+innerHeight>=document.documentElement.scrollHeight-2;
+  return ()=>{
+    const n=document.querySelectorAll(selector)[index]?.getBoundingClientRect();
+    if(boven || onder)scrollTo(0,boven?0:document.documentElement.scrollHeight);
+    else if(n)scrollBy(0,n.top+n.height*pct-y);
+  }
+}
+function wisselTaal(wissel){
+  const taal=document.querySelector('.taal');
+  const links=[...taal.querySelectorAll('a')];
+  let teller=0;
+  async function ga(a,nieuw){
+    const id=++teller;
+    const url=new URL(a.href);
+    url.hash=location.hash;
+    try{
+      const toon=await wissel(a.hreflang,url.pathname);
+      if(id!==teller)return;
+      if(nieuw)history.pushState(null,'',url);
+      document.documentElement.lang=a.hreflang;
+      for(const link of links)link.removeAttribute('aria-current');
+      a.setAttribute('aria-current','page');
+      taal.setAttribute('aria-label',{nl:'Taal',en:'Language',fr:'Langue'}[a.hreflang]);
+      toon();
+    }catch{location.assign(url)}
+  }
+  taal.addEventListener('click',ev=>{
+    const a=ev.target.closest('a');
+    if(!a||ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey||ev.button!==0)return;
+    ev.preventDefault();
+    if(!a.hasAttribute('aria-current'))ga(a,true);
+    else teller++;
+  });
+  addEventListener('popstate',()=>{
+    const a=links.find(a=>a.pathname===location.pathname);
+    if(a&&!a.hasAttribute('aria-current'))ga(a,false);
+  });
+}
+
+(() => {
+    // Zelfde woorden, volgorde en timing als het woordmerk op xlx.art.
+  const mark = document.querySelector('.mark');
+  const pre = mark.querySelector('.pre'), suf = mark.querySelector('.suf');
+  const P = { tempo: 1, nervous: 0.65, pause: 1 };   // afgesteld in schets v4 (26.11)
+
+  const WORDS = [['b','nce'], ['','gance'], ['','vate'], ['ec','gy'], ['techn','gy'], ['psych','gy']];
+  const rnd = (a, b) => a + Math.random() * (b - a);
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let timer;
+  function stopMark() {
+    clearTimeout(timer);
+    document.removeEventListener('visibilitychange', restart);
+    motion.removeEventListener('change', restart);
+    off();
+    mark.classList.remove('gone');
+  }
+  function restart() {
+    stopMark();
+    document.addEventListener('visibilitychange', restart);
+    motion.addEventListener('change', restart);
+    if (!document.hidden && !motion.matches) play();
+  }
+  const wait = ms => new Promise(resolve => {timer = setTimeout(resolve, ms);});
+  const t = ms => wait(ms / P.tempo);           // tempo schaalt de woorden
+  const p = ms => wait(ms * P.pause);           // pauze-schuif schaalt de stiltes
+  const on  = ([a, b]) => { pre.textContent = a; suf.textContent = b; };
+  const off = () => { pre.textContent = ''; suf.textContent = ''; };
+
+  const flash = async w => { on(w); await t(rnd(80, 200)); off(); };
+  const stutter = async (w, n) => {
+    for (let i = 0; i < n; i++) {
+      on(w);  await t(rnd(60, 120));
+      off();  if (i < n - 1) await t(rnd(70, 150));
+    }
+  };
+  const hold = async w => { on(w); await t(rnd(800, 1600)); off(); };
+  const stutterHold = async w => { await stutter(w, 2); await t(rnd(70, 130)); on(w); await t(rnd(900, 1400)); off(); };
+
+  const bxl = async () => {
+    on(['b','']);                   await wait(1000);
+    mark.classList.add('gone');     await wait(1200);
+    mark.classList.remove('gone');  await wait(800);
+    off();
+  };
+
+  // kies een ritme; 'nervous' = kans op flits of stotter
+  const pattern = w => {
+    if (Math.random() < P.nervous) return Math.random() < 0.38 ? flash(w) : stutter(w, 2 + Math.floor(Math.random() * 3));
+    return Math.random() < 0.57 ? hold(w) : stutterHold(w);
+  };
+
+  // snelle opening: alle woorden één keer kort na elkaar, willekeurige volgorde (±1 s)
+  const burst = async () => {
+    const all = [...WORDS, ['b','']].sort(() => Math.random() - 0.5);
+    for (const w of all) { on(w); await wait(90); off(); await wait(40); }
+  };
+
+  async function play() {
+    await wait(200);
+    await burst();
+    await wait(600);
+    await bxl();
+    let last = -1, sinceBxl = 0;
+    for (;;) {
+      // stilte: meestal kort tot middellang, soms lang
+      await p(Math.random() < 0.15 ? rnd(3000, 5000) : rnd(300, 2500));
+      if (sinceBxl >= WORDS.length && Math.random() < 0.5) { await bxl(); sinceBxl = 0; continue; }
+      let n; do { n = Math.floor(Math.random() * WORDS.length); } while (n === last);
+      last = n; sinceBxl++;
+      await pattern(WORDS[n]);
+    }
+  }
+  restart();
+
+  const laden=fetch('/assets/documentatie.json').then(r=>r.json()).catch(()=>null);
+  const bytes=s=>Uint8Array.from(atob(s),x=>x.charCodeAt(0));
+  const form=document.querySelector('form'), fout=document.getElementById('fout'), input=document.getElementById('pw');
+  form.addEventListener('submit',async ev=>{
+    ev.preventDefault();
+    if(!window.crypto?.subtle){fout.textContent='Open this page in a recent browser such as Safari or Chrome.';return;}
+    const button=form.querySelector('button');
+    if(button.disabled)return;
+    fout.textContent='';button.disabled=true;
+    try{
+      const bundel=await laden;
+      if(!bundel)throw Error();
+      const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(input.value.trim().toLowerCase()),'PBKDF2',false,['deriveKey']);
+      const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:bytes(bundel[0]),iterations:250000,hash:'SHA-256'},k,{name:'AES-GCM',length:256},false,['decrypt']);
+      const raw=await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes(bundel[1])},key,bytes(bundel[2]));
+      const {bodies,images,cvs}=JSON.parse(new TextDecoder().decode(raw));
+      const pdfs={};
+      for(const [id,data] of Object.entries(cvs))
+        pdfs[id]=URL.createObjectURL(new Blob([bytes(data)],{type:'application/pdf'}));
+      const taal=document.querySelector('.taal');
+      const inhoud=document.createElement('div');
+      function toon(lang){
+        const open=[...inhoud.querySelectorAll('details')].map(e=>e.open);
+        const t=document.createElement('template');
+        t.innerHTML=bodies[lang];
+        t.content.querySelectorAll('details').forEach((el,i)=>el.open=!!open[i]);
+        for(const img of t.content.querySelectorAll('img'))img.src=images[img.dataset.foto];
+        for(const a of t.content.querySelectorAll('a[data-cv]'))a.href=pdfs[a.dataset.cv];
+        inhoud.replaceChildren(t.content);
+        document.title='xlx · '+inhoud.querySelector('h1').textContent+' 2028–2032';
+        updateNav();
+      }
+      function updateNav(){
+        const anchors=[...inhoud.querySelectorAll('nav a:not(.merk)')];
+        let pos=-1;
+        anchors.forEach((a,i)=>{
+          if(document.getElementById(a.hash.slice(1)).getBoundingClientRect().top<=Math.max(innerHeight*.28,100))pos=i;
+        });
+        anchors.forEach((a,i)=>{if(i===pos)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+      }
+      input.value='';
+      stopMark();
+      taal.classList.add('wit');
+      document.body.replaceChildren(taal,inhoud);
+      toon(document.documentElement.lang);
+      wisselTaal(lang=>()=>{
+        const herstel=positie('.kop,.strip,.studio>p,summary,details p,.bio h2,.bio p,.portret,dl>div,.traject h3,.traject p,.werk figure,.werk h3,.werk p,.links,.four,.gast,.reactie,footer');
+        toon(lang);herstel();updateNav();
+      });
+      window.addEventListener('scroll',updateNav,{passive:true});
+      window.addEventListener('resize',updateNav);
+      await document.fonts.ready;
+      const target=document.getElementById(location.hash.slice(1))||document.getElementById('boven');
+      target.setAttribute('tabindex','-1');target.focus({preventScroll:true});target.scrollIntoView();
+    }catch(error){
+      fout.textContent=error.name==='OperationError'?'Incorrect password. Please try again.':'Reload this page in your browser.';
+      button.disabled=false;input.select();
+    }
+  });
+})();
+</script></body></html>
